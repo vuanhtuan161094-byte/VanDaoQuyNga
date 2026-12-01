@@ -1,0 +1,149 @@
+[
+  {
+    "id": "C001",
+    "name": "Tần Thần Vũ",
+    "profile": "Nam 19, dược đồng Hồi Xuân Đường, nghèo, cha mẹ phàm nhân, thanh tú, gầy, kín đáo; ngũ hành tạp căn Phế phẩm. Muốn thống trị mọi thứ; thực dụng, háo sắc, ham hưởng thụ, sát phạt, lươn lẹo, kiên nhẫn. Nhược: tham, đa nghi, hiếu kỳ, chấp kiểm soát, che giấu tình cảm; biến đổi mạnh bởi Đạo Nhiễm.",
+    "status": "BASELINE",
+    "source": "N2.7/8"
+  },
+  {
+    "id": "C002",
+    "name": "Mạc Hoài Sơn",
+    "profile": "Lão dược sư chủ Hồi Xuân Đường; dạy nghề Thần Vũ, có tri thức y dược; không mặc định biết hết dị tượng.",
+    "status": "BASELINE",
+    "source": "N2.7/8"
+  },
+  {
+    "id": "C003",
+    "name": "Tô Thanh Ly",
+    "profile": "22, nữ y sư phố Đông; độc lập, nghiên cứu dược liệu, có lợi ích riêng.",
+    "status": "BASELINE",
+    "source": "N2.7/8"
+  },
+  {
+    "id": "C004",
+    "name": "Lục Thừa An",
+    "profile": "21, gia tộc tu tiên, thượng phẩm linh căn, kiếm và tổ chức, muốn tự lập; trách nhiệm gia tộc.",
+    "status": "BASELINE",
+    "source": "N2.7/8"
+  },
+  {
+    "id": "C005",
+    "name": "Bùi Tử Hành",
+    "profile": "20, con thương nhân, không linh căn theo phép đo thường; làm giàu và bảo vệ nhà; thông tin, giao tiếp.",
+    "status": "BASELINE",
+    "source": "N2.7/8"
+  },
+  {
+    "id": "C006",
+    "name": "Kỷ Vô Nhai",
+    "profile": "Tán tu Trúc Cơ, nhiều bí danh, thọ nguyên hạn chế; săn truyền thừa, thận trọng.",
+    "status": "BASELINE",
+    "source": "N2.7/8"
+  },
+  {
+    "id": "C010",
+    "name": "Lương Đại Hải (người bệnh)",
+    "profile": "37 theo lời khai; sinh 19/8, thôn Thượng Lâm; vợ, mẹ, con trai; thẻ số 17 sứt góc; CH1–2",
+    "status": "DRAFT",
+    "source": "CH1–3"
+  },
+  {
+    "id": "C011",
+    "name": "Thi thể mang tên Lương Đại Hải",
+    "profile": "38 theo sổ quan phủ; sẹo giống, ít chai tay theo lời Mạc; thân phận chưa xác định",
+    "status": "DRAFT",
+    "source": "CH1–3"
+  },
+  {
+    "id": "C012",
+    "name": "Phùng lão",
+    "profile": "Hơn 50; hái thuốc; nguồn hàng bí mật, không đồng nhất lời khai",
+    "status": "DRAFT",
+    "source": "CH1–3"
+  },
+  {
+    "id": "C013",
+    "name": "Trương Thuận",
+    "profile": "Nha dịch giao xác; nguồn tin gián tiếp qua Bùi",
+    "status": "DRAFT",
+    "source": "CH1–3"
+  },
+  {
+    "id": "C014",
+    "name": "Người áo đen",
+    "profile": "Khoảng 40; tự xưng bạn cũ; chưa rõ phe; CH2",
+    "status": "DRAFT",
+    "source": "CH1–3"
+  },
+  {
+    "id": "C015",
+    "name": "Quản sự Lý gia",
+    "profile": "Nợ tiền thuốc, trả 98 văn CH1",
+    "status": "DRAFT",
+    "source": "CH1–3"
+  },
+  {
+    "id": "C016",
+    "name": "Lưu thúc",
+    "profile": "Đánh xe củi; nợ tiền thuốc",
+    "status": "DRAFT",
+    "source": "CH1–3"
+  },
+  {
+    "id": "C017",
+    "name": "Chưởng quầy Vĩnh An",
+    "profile": "Phụ nhân trung niên; nhận tiền người áo đen",
+    "status": "DRAFT",
+    "source": "CH1–3"
+  },
+  {
+    "id": "C018",
+    "name": "Cha Bùi Tử Hành",
+    "profile": "Thương nhân lương thực, từng giới thiệu C001 học nghề",
+    "status": "DRAFT",
+    "source": "CH1–3"
+  },
+  {
+    "id": "C019",
+    "name": "Cha Tần Thần Vũ",
+    "profile": "Phàm nhân; qua đời khi C001 15 tuổi theo CH2",
+    "status": "DRAFT",
+    "source": "CH1–3"
+  },
+  {
+    "id": "C020",
+    "name": "Mẹ Tần Thần Vũ",
+    "profile": "Phàm nhân; tên và tình trạng chưa xác định",
+    "status": "DRAFT",
+    "source": "CH1–3"
+  },
+  {
+    "id": "C021",
+    "name": "Mẹ Tô Thanh Ly",
+    "profile": "Mời con về dự gặp người Chu gia; CH3",
+    "status": "DRAFT",
+    "source": "CH1–3"
+  },
+  {
+    "id": "C022",
+    "name": "Cha Tô Thanh Ly",
+    "profile": "Muốn con về dùng cơm có khách Chu gia; CH3",
+    "status": "DRAFT",
+    "source": "CH1–3"
+  },
+  {
+    "id": "C023",
+    "name": "Vợ Lương Đại Hải",
+    "profile": "Được báo từ chối nhận xác; chưa thấy trực tiếp",
+    "status": "DRAFT",
+    "source": "CH1–3"
+  },
+  {
+    "id": "C024",
+    "name": "Con trai Lương Đại Hải",
+    "profile": "Được báo đi cùng mẹ; chưa thấy trực tiếp",
+    "status": "DRAFT",
+    "source": "CH1–3"
+  }
+]

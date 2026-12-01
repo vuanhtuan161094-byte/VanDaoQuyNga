@@ -1,0 +1,159 @@
+[
+  {
+    "id": "METHOD-001",
+    "status": "DRAFT",
+    "source": "CH3; tên xuất hiện trong bản thảo",
+    "name": "Dưỡng Tức Yếu Lược",
+    "type": "Dưỡng sinh phàm tục",
+    "condition": "Mạc giao đọc CH3; chưa xác định quyền sở hữu",
+    "limit": "Điều hòa thân thể, chưa dẫn khí",
+    "character_ref": "C001"
+  },
+  {
+    "id": "METHOD-002",
+    "status": "BASELINE",
+    "source": "N2.5; thiết kế tham chiếu",
+    "name": "Thanh Mộc Dẫn Khí Pháp",
+    "type": "Chủ tu sơ cấp",
+    "condition": "cần truyền thụ",
+    "limit": "Chỉ tương thích điều kiện mộc"
+  },
+  {
+    "id": "METHOD-003",
+    "status": "BASELINE",
+    "source": "N2.5; thiết kế tham chiếu",
+    "name": "Bách Dược Thối Thể Pháp",
+    "type": "Tàn thiên luyện thể",
+    "condition": "Cần truyền thụ bản hợp lệ",
+    "limit": "Thiếu yếu quyết, nguy cơ tổn thương"
+  },
+  {
+    "id": "METHOD-004",
+    "status": "BASELINE",
+    "source": "N2.5; thiết kế tham chiếu",
+    "name": "Liễm Tức Thuật",
+    "type": "Ẩn khí tức",
+    "condition": "Cần pháp lực",
+    "limit": "Không qua mọi phương thức dò xét"
+  },
+  {
+    "id": "METHOD-008",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Kim Thủy Tuần Mạch Quyết",
+    "type": "Chủ tu",
+    "condition": "Hai nguồn khí tương thích, học đường dẫn riêng",
+    "limit": "Mất cân bằng gây nghẽn mạch",
+    "dao_ref": "DAO-045"
+  },
+  {
+    "id": "METHOD-009",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Hậu Thổ Trụ Thân",
+    "type": "Luyện thể",
+    "condition": "Địa khí ổn định, dưỡng xương trước",
+    "limit": "Giảm linh hoạt khi tích quá nhiều",
+    "dao_ref": "DAO-005"
+  },
+  {
+    "id": "METHOD-010",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Tĩnh Niệm Dưỡng Hồn",
+    "type": "Luyện hồn",
+    "condition": "Môi trường yên, tự kiểm ký ức",
+    "limit": "Không kháng được xâm nhập mạnh",
+    "dao_ref": "DAO-022"
+  },
+  {
+    "id": "METHOD-011",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Hồi Lưu Dưỡng Nguyên",
+    "type": "Dưỡng sinh",
+    "condition": "Pháp lực dư, thân thể không rách căn cơ",
+    "limit": "Chuyển hóa có hao tổn",
+    "dao_ref": "DAO-088"
+  },
+  {
+    "id": "METHOD-012",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Phong Bộ Thất Chuyển",
+    "type": "Thân pháp",
+    "condition": "Đường khí chân ổn định, mặt đất có điểm tựa",
+    "limit": "Không phải dịch chuyển",
+    "dao_ref": "DAO-007"
+  },
+  {
+    "id": "METHOD-013",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Ẩn Hương Liễm Tức",
+    "type": "Liễm tức",
+    "condition": "Vật liệu che mùi và kiểm soát khí",
+    "limit": "Không giấu dấu chân hoặc nhân quả",
+    "dao_ref": "DAO-040"
+  },
+  {
+    "id": "METHOD-014",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Lưỡng Tức Cộng Tu",
+    "type": "Song tu",
+    "condition": "Các bên tự nguyện, hai nguồn bổ trợ",
+    "limit": "Chênh căn cơ có thể phản phệ cả hai",
+    "dao_ref": "DAO-089"
+  },
+  {
+    "id": "METHOD-015",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Thạch Văn Luyện Cốt",
+    "type": "Luyện thể",
+    "condition": "Khoáng phù hợp, y sư giám sát",
+    "limit": "Tích khoáng sai gây giòn xương",
+    "dao_ref": "DAO-014"
+  },
+  {
+    "id": "METHOD-016",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Huyết Ấn Dưỡng Mạch",
+    "type": "Huyết mạch",
+    "condition": "Mẫu huyết tương thích",
+    "limit": "Không tạo huyết mạch cao từ không",
+    "dao_ref": "DAO-012"
+  },
+  {
+    "id": "METHOD-017",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Tàng Mộng Tĩnh Tâm",
+    "type": "Luyện hồn",
+    "condition": "Ghi chép ký ức trước khi nhập mộng",
+    "limit": "Mộng không bảo đảm là thật",
+    "dao_ref": "DAO-023"
+  },
+  {
+    "id": "METHOD-018",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Bách Lưu Giải Pháp",
+    "type": "Dung hợp",
+    "condition": "Từng phương pháp đã kiểm chứng riêng",
+    "limit": "Xung đột có thể phá chu trình",
+    "dao_ref": "DAO-089"
+  },
+  {
+    "id": "METHOD-019",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Tàn Niệm Thủ Thân",
+    "type": "Bí pháp",
+    "condition": "Lưu một ý niệm qua vật dẫn",
+    "limit": "Không tái tạo toàn bộ bản ngã",
+    "dao_ref": "DAO-027"
+  }
+]

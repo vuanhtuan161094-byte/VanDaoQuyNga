@@ -1,0 +1,167 @@
+[
+  {
+    "id": "EVENT-001",
+    "status": "DRAFT",
+    "source": "CH1–3 (mốc ngày suy từ CH1)",
+    "chapter": "CH0001",
+    "time": "08-09",
+    "location_ref": "LOC-011",
+    "participants": "C001,C002,C011,C013",
+    "event": "Thi thể giao để khám độc, theo hồi tưởng",
+    "event_status": "DRAFT"
+  },
+  {
+    "id": "EVENT-002",
+    "status": "DRAFT",
+    "source": "CH1–3 (mốc ngày suy từ CH1)",
+    "chapter": "CH0002",
+    "time": "08-10 chiều",
+    "location_ref": "LOC-016",
+    "participants": "C013",
+    "event": "Phong cầu theo tin Bùi",
+    "event_status": "REPORTED"
+  },
+  {
+    "id": "EVENT-003",
+    "status": "DRAFT",
+    "source": "CH1–3 (mốc ngày suy từ CH1)",
+    "chapter": "CH0001",
+    "time": "08-12 sáng",
+    "location_ref": "LOC-011",
+    "participants": "C001,C002,C015",
+    "event": "Mạc giữ bạch tu căn; Lý trả 98 văn",
+    "event_status": "DRAFT"
+  },
+  {
+    "id": "EVENT-004",
+    "status": "DRAFT",
+    "source": "CH1–3 (mốc ngày suy từ CH1)",
+    "chapter": "CH0001",
+    "time": "08-12 trưa",
+    "location_ref": "LOC-011",
+    "participants": "C001,C002,C010",
+    "event": "Lương khám, đơn viết sẵn, Mạc cho tiền trọ",
+    "event_status": "DRAFT"
+  },
+  {
+    "id": "EVENT-005",
+    "status": "DRAFT",
+    "source": "CH1–3 (mốc ngày suy từ CH1)",
+    "chapter": "CH0001",
+    "time": "08-12 tối",
+    "location_ref": "LOC-025",
+    "participants": "C001",
+    "event": "Đọc sổ, thấy trang cắt, đếm 2 lượng + 214 văn",
+    "event_status": "DRAFT"
+  },
+  {
+    "id": "EVENT-006",
+    "status": "DRAFT",
+    "source": "CH1–3 (mốc ngày suy từ CH1)",
+    "chapter": "CH0002",
+    "time": "08-13 sáng",
+    "location_ref": "LOC-012",
+    "participants": "C001,C005,C012,C003",
+    "event": "Mặc cả và tìm tin; Phùng bán cho Tô",
+    "event_status": "DRAFT"
+  },
+  {
+    "id": "EVENT-007",
+    "status": "DRAFT",
+    "source": "CH1–3 (mốc ngày suy từ CH1)",
+    "chapter": "CH0002",
+    "time": "08-13 chiều",
+    "location_ref": "LOC-011",
+    "participants": "C001,C002,C005",
+    "event": "Trả bạc mua thuốc; nhận tin và đơn mới",
+    "event_status": "DRAFT"
+  },
+  {
+    "id": "EVENT-008",
+    "status": "DRAFT",
+    "source": "CH1–3 (mốc ngày suy từ CH1)",
+    "chapter": "CH0002",
+    "time": "08-13 cuối giờ Thân",
+    "location_ref": "LOC-026",
+    "participants": "C001,C010,C014",
+    "event": "Thấy thẻ số 17, người áo đen tới",
+    "event_status": "DRAFT"
+  },
+  {
+    "id": "EVENT-009",
+    "status": "DRAFT",
+    "source": "CH1–3 (mốc ngày suy từ CH1)",
+    "chapter": "CH0003",
+    "time": "08-13 tối",
+    "location_ref": "LOC-011",
+    "participants": "C001,C002",
+    "event": "Mạc hỏi sổ; giao sách dưỡng tức",
+    "event_status": "DRAFT"
+  },
+  {
+    "id": "EVENT-010",
+    "status": "DRAFT",
+    "source": "CH1–3 (mốc ngày suy từ CH1)",
+    "chapter": "CH0003",
+    "time": "08-14 sáng",
+    "location_ref": "LOC-011",
+    "participants": "C001,C002,C003",
+    "event": "Ba mẫu rễ, hẹn đi tìm nguồn",
+    "event_status": "DRAFT"
+  },
+  {
+    "id": "EVENT-011",
+    "status": "DRAFT",
+    "source": "CH1–3 (mốc ngày suy từ CH1)",
+    "chapter": "CH0003",
+    "time": "08-14 trưa–chiều",
+    "location_ref": "LOC-021",
+    "participants": "C001,C003,C012",
+    "event": "Bãi thuốc thường, Phùng từ chối chỉ nguồn",
+    "event_status": "DRAFT"
+  },
+  {
+    "id": "EVENT-012",
+    "status": "DRAFT",
+    "source": "CH1–3 (mốc ngày suy từ CH1)",
+    "chapter": "CH0003",
+    "time": "08-14 chiều",
+    "location_ref": "LOC-011",
+    "participants": "C001,C002",
+    "event": "Thấy thẻ nguyên góc, nghe tin Lương rời trọ",
+    "event_status": "DRAFT"
+  },
+  {
+    "id": "EVENT-013",
+    "status": "DRAFT",
+    "source": "CH1–3 (mốc ngày suy từ CH1)",
+    "chapter": "CH0003",
+    "time": "08-14 tối",
+    "location_ref": "LOC-013",
+    "participants": "C003,C021",
+    "event": "Mẹ Tô đưa tin khách Chu gia",
+    "event_status": "DRAFT"
+  },
+  {
+    "id": "EVENT-014",
+    "status": "DRAFT",
+    "source": "CH1–3 (mốc ngày suy từ CH1)",
+    "chapter": "CH0003",
+    "time": "08-14 đêm",
+    "location_ref": "LOC-025",
+    "participants": "C001,C005",
+    "event": "Tin xe trả, mất muối, vợ Lương từ chối xác",
+    "event_status": "DRAFT"
+  },
+  {
+    "id": "EVENT-015",
+    "status": "DRAFT",
+    "source": "CH1–3 (mốc ngày suy từ CH1)",
+    "chapter": "CH0004+",
+    "time": "08-16 dự kiến",
+    "location_ref": "LOC-022",
+    "participants": "C001,C003,C012",
+    "event": "Hẹn Phùng cung cấp rễ",
+    "event_status": "PLANNED"
+  }
+]

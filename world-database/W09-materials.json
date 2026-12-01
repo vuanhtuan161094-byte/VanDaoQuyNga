@@ -1,0 +1,182 @@
+[
+  {
+    "id": "MAT-001",
+    "status": "PROPOSED",
+    "source": "N4.1–N4.10",
+    "name": "Tre",
+    "use": "Giỏ, gậy, công cụ",
+    "origin": "Vùng trấn",
+    "limit": "Mục khi ẩm"
+  },
+  {
+    "id": "MAT-002",
+    "status": "PROPOSED",
+    "source": "N4.1–N4.10",
+    "name": "Thép phàm",
+    "use": "Dao, binh khí",
+    "origin": "Thợ rèn",
+    "limit": "Gỉ, cần bảo trì"
+  },
+  {
+    "id": "MAT-003",
+    "status": "PROPOSED",
+    "source": "N4.1–N4.10",
+    "name": "Đồng",
+    "use": "Cân và tiền",
+    "origin": "Thương mại",
+    "limit": "Không dẫn linh lực mặc định"
+  },
+  {
+    "id": "MAT-004",
+    "status": "PROPOSED",
+    "source": "N4.1–N4.10",
+    "name": "Giấy dầu",
+    "use": "Sách và bảo quản",
+    "origin": "Chợ",
+    "limit": "Cháy, hỏng"
+  },
+  {
+    "id": "MAT-005",
+    "status": "PROPOSED",
+    "source": "N4.1–N4.10",
+    "name": "Linh thiết",
+    "use": "Pháp khí",
+    "origin": "Linh mạch",
+    "limit": "Tinh luyện hao hụt"
+  },
+  {
+    "id": "MAT-006",
+    "status": "PROPOSED",
+    "source": "N4.1–N4.10",
+    "name": "Thủy tinh linh",
+    "use": "Vật dẫn thủy",
+    "origin": "Mỏ thủy tính",
+    "limit": "Nứt khi xung đột"
+  },
+  {
+    "id": "MAT-007",
+    "status": "PROPOSED",
+    "source": "N4.1–N4.10",
+    "name": "Hỏa văn thạch",
+    "use": "Vật dẫn nhiệt",
+    "origin": "Địa nhiệt",
+    "limit": "Mất ổn định khi quá tải"
+  },
+  {
+    "id": "MAT-008",
+    "status": "PROPOSED",
+    "source": "N4.1–N4.10",
+    "name": "Hư không thạch",
+    "use": "Không gian",
+    "origin": "Di tích",
+    "limit": "Cần neo biên"
+  },
+  {
+    "id": "MAT-009",
+    "status": "PROPOSED",
+    "source": "N4.1–N4.10",
+    "name": "Hồn tinh",
+    "use": "Hồn nguyên",
+    "origin": "Nguồn hồn thể xác định",
+    "limit": "Nhiễm ký ức"
+  },
+  {
+    "id": "MAT-010",
+    "status": "PROPOSED",
+    "source": "N4.1–N4.10",
+    "name": "Giới tinh",
+    "use": "Căn nguyên giới",
+    "origin": "Giới suy tàn",
+    "limit": "Khai thác ảnh hưởng môi trường"
+  },
+  {
+    "id": "MAT-011",
+    "status": "PROPOSED",
+    "source": "N4.1–N4.10",
+    "name": "Cát trắng bám rễ",
+    "use": "Dấu vật chất",
+    "origin": "Nguồn chưa rõ",
+    "limit": "Không kết luận nguồn từ màu sắc đơn độc"
+  },
+  {
+    "id": "MAT-012",
+    "status": "PROPOSED",
+    "source": "N4.1–N4.10",
+    "name": "Đất nâu vàng",
+    "use": "Mẫu so sánh",
+    "origin": "Bãi thuốc giả định",
+    "limit": "Không đại diện toàn núi"
+  },
+  {
+    "id": "MAT-013",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Bích Ngọc Sa",
+    "use": "Lớp lót lò",
+    "origin": "Bãi cát linh mạch",
+    "limit": "Dễ giòn khi nhiệt đổi nhanh"
+  },
+  {
+    "id": "MAT-014",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Hàn Vân Thiết",
+    "use": "Chế khí chịu lạnh",
+    "origin": "Mỏ lạnh Bắc Hoang",
+    "limit": "Cần luyện trong môi trường phù hợp"
+  },
+  {
+    "id": "MAT-015",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Linh Tơ",
+    "use": "Sợi dẫn pháp lực",
+    "origin": "Linh trùng",
+    "limit": "Cắt đứt khi quá tải"
+  },
+  {
+    "id": "MAT-016",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Thủy Ngọc",
+    "use": "Vật chứa thủy tính",
+    "origin": "Suối khoáng",
+    "limit": "Không chứa hỏa mạnh"
+  },
+  {
+    "id": "MAT-017",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Mộc Tủy",
+    "use": "Vật liệu dưỡng sinh",
+    "origin": "Cổ mộc có linh tính",
+    "limit": "Thu quá nhiều làm cây chết"
+  },
+  {
+    "id": "MAT-018",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Lôi Văn Đồng",
+    "use": "Dẫn dao động lôi",
+    "origin": "Mỏ chịu thiên tượng",
+    "limit": "Không tự phát điện vô hạn"
+  },
+  {
+    "id": "MAT-019",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Hồn Sa",
+    "use": "Vật dẫn thần hồn",
+    "origin": "Vùng tích niệm",
+    "limit": "Dễ lưu dấu cũ"
+  },
+  {
+    "id": "MAT-020",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Trấn Tức Thạch",
+    "use": "Trận cơ liễm tức",
+    "origin": "Địa mạch tĩnh",
+    "limit": "Cần đặt đúng hướng"
+  }
+]

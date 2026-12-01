@@ -1,0 +1,161 @@
+[
+  {
+    "id": "FORM-001",
+    "status": "PROPOSED",
+    "source": "N4.1–N4.10",
+    "name": "Tụ khí trận",
+    "effect": "Tập trung khí",
+    "condition": "Trận nhãn, nguồn khí",
+    "limit": "Không tự sinh năng lượng",
+    "related_ref": "DAO-084"
+  },
+  {
+    "id": "FORM-002",
+    "status": "PROPOSED",
+    "source": "N4.1–N4.10",
+    "name": "Hộ viện trận",
+    "effect": "Phòng ngự",
+    "condition": "Biên trận, vật dẫn",
+    "limit": "Có điểm phá",
+    "related_ref": "DAO-084"
+  },
+  {
+    "id": "FORM-003",
+    "status": "PROPOSED",
+    "source": "N4.1–N4.10",
+    "name": "Liễm tức trận",
+    "effect": "Che dấu",
+    "condition": "Nguồn lực ổn định",
+    "limit": "Không che mọi dấu",
+    "related_ref": "DAO-084"
+  },
+  {
+    "id": "FORM-004",
+    "status": "PROPOSED",
+    "source": "N4.1–N4.10",
+    "name": "Phù truyền âm",
+    "effect": "Truyền tin",
+    "condition": "Cặp vật dẫn",
+    "limit": "Tầm và thời hạn",
+    "related_ref": "DAO-085"
+  },
+  {
+    "id": "FORM-005",
+    "status": "PROPOSED",
+    "source": "N4.1–N4.10",
+    "name": "Phù hộ thân",
+    "effect": "Phòng ngự",
+    "condition": "Vật dẫn nguyên vẹn",
+    "limit": "Tiêu hao khi kích hoạt",
+    "related_ref": "DAO-085"
+  },
+  {
+    "id": "FORM-006",
+    "status": "PROPOSED",
+    "source": "N4.1–N4.10",
+    "name": "Khế ước giao thương",
+    "effect": "Ràng buộc giao dịch",
+    "condition": "Điều khoản, luật có hiệu lực",
+    "limit": "Lỗ hổng, phạm vi",
+    "related_ref": "DAO-062"
+  },
+  {
+    "id": "FORM-007",
+    "status": "PROPOSED",
+    "source": "N4.1–N4.10",
+    "name": "Khế ước ngự thú",
+    "effect": "Cộng tác hoặc ràng buộc",
+    "condition": "Tương thích, điều kiện",
+    "limit": "Có thể bị phá",
+    "related_ref": "DAO-062"
+  },
+  {
+    "id": "FORM-008",
+    "status": "PROPOSED",
+    "source": "N4.1–N4.10",
+    "name": "Cấm chế kho",
+    "effect": "Hạn chế truy cập",
+    "condition": "Ấn ký, vật dẫn",
+    "limit": "Không bảo vệ mọi đường",
+    "related_ref": "DAO-051"
+  },
+  {
+    "id": "FORM-009",
+    "status": "PROPOSED",
+    "source": "N4.1–N4.10",
+    "name": "Trấn dị trận",
+    "effect": "Cô lập dị tượng",
+    "condition": "Phải hiểu điều kiện kích hoạt",
+    "limit": "Không áp mọi dị tượng"
+  },
+  {
+    "id": "FORM-010",
+    "status": "PROPOSED",
+    "source": "N4.1–N4.10",
+    "name": "Tế nghi danh húy",
+    "effect": "Tiếp xúc dấu tên",
+    "condition": "Danh tính và vật dẫn xác thực",
+    "limit": "Sai mục tiêu, phản dò",
+    "related_ref": "DAO-091"
+  },
+  {
+    "id": "FORM-011",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Dược Hạp Ổn Ẩm Phù",
+    "effect": "Giảm thất thoát ẩm",
+    "condition": "Vật dẫn kín",
+    "limit": "Không giữ thuốc vô thời hạn",
+    "related_ref": "ITEM-016"
+  },
+  {
+    "id": "FORM-012",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Thính Phong Trận",
+    "effect": "Đo dao động khí lưu",
+    "condition": "Nhiều điểm đo ổn định",
+    "limit": "Môi trường nhiễu gây báo sai",
+    "related_ref": "DAO-007"
+  },
+  {
+    "id": "FORM-013",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Hồi Nguyên Tiểu Trận",
+    "effect": "Phân phối nguồn linh lực",
+    "condition": "Có nguồn dự trữ",
+    "limit": "Không sinh năng lượng",
+    "related_ref": "DAO-088"
+  },
+  {
+    "id": "FORM-014",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Định Neo Trận",
+    "effect": "Ổn định điểm neo",
+    "condition": "Đã xác minh miền luật",
+    "limit": "Hỏng trận cơ cắt đường",
+    "related_ref": "DAO-052"
+  },
+  {
+    "id": "FORM-015",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Kiểm Khế Phù",
+    "effect": "Báo sai khác điều khoản đã ký",
+    "condition": "Có bản khế và quyền kiểm tra",
+    "limit": "Không đọc ý định thật",
+    "related_ref": "DAO-062"
+  },
+  {
+    "id": "FORM-016",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Hộ Mạch Trận",
+    "effect": "Giảm dao động pháp lực ngoài thân",
+    "condition": "Người dùng có tương thích",
+    "limit": "Không sửa kinh mạch vỡ",
+    "related_ref": "HERB-006"
+  }
+]

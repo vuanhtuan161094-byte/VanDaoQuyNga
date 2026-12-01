@@ -1,0 +1,242 @@
+[
+  {
+    "id": "RACE-001",
+    "name": "Nhân",
+    "status": "BASELINE",
+    "source": "N2.6/51B",
+    "limit_proposed": "thích nghi, truyền thừa",
+    "existence_proposed": "Thân huyết nhục đa dạng",
+    "advantage_proposed": "Khả năng học nghề và kết hợp phương pháp",
+    "ecology_limit_proposed": "Phụ thuộc môi trường, tuổi thọ, cơ thể"
+  },
+  {
+    "id": "RACE-002",
+    "name": "Yêu",
+    "status": "BASELINE",
+    "source": "N2.6/51B",
+    "limit_proposed": "huyết mạch không đồng nghĩa văn minh",
+    "existence_proposed": "Biến thể từ sinh vật hoặc dòng huyết mạch",
+    "advantage_proposed": "Thiên phú gắn sinh thái",
+    "ecology_limit_proposed": "Không phải mọi yêu thú thành yêu tộc"
+  },
+  {
+    "id": "RACE-003",
+    "name": "Man",
+    "status": "BASELINE",
+    "source": "N2.6/51B",
+    "limit_proposed": "thể chất không miễn thần hồn",
+    "existence_proposed": "Thân thể thích nghi lao động và chiến đấu",
+    "advantage_proposed": "Bảo tồn sinh cơ, truyền kinh nghiệm",
+    "ecology_limit_proposed": "Không mặc định kém trí tuệ"
+  },
+  {
+    "id": "RACE-004",
+    "name": "Long",
+    "status": "BASELINE",
+    "source": "N2.6/51B",
+    "limit_proposed": "huyết mạch cần tài nguyên",
+    "existence_proposed": "Huyết mạch nhiều chi phân hóa",
+    "advantage_proposed": "Thích nghi nhiều môi trường",
+    "ecology_limit_proposed": "Huyết mạch cần dưỡng, không bảo đảm vượt cấp"
+  },
+  {
+    "id": "RACE-005",
+    "name": "Trùng",
+    "status": "BASELINE",
+    "source": "N2.6/51B",
+    "limit_proposed": "quần thể có giới hạn thức ăn",
+    "existence_proposed": "Tổ đơn lẻ hoặc tập thể",
+    "advantage_proposed": "Chia vai và thích nghi",
+    "ecology_limit_proposed": "Tổn thất môi trường có thể làm quần thể suy"
+  },
+  {
+    "id": "RACE-006",
+    "name": "Hải",
+    "status": "BASELINE",
+    "source": "N2.6/51B",
+    "limit_proposed": "phụ thuộc sinh cảnh nước",
+    "existence_proposed": "Hệ sinh thái biển, sông hoặc thủy giới",
+    "advantage_proposed": "Vận hành nguồn thủy tính",
+    "ecology_limit_proposed": "Không phải mọi cá thể sống được trên cạn"
+  },
+  {
+    "id": "RACE-007",
+    "name": "Linh",
+    "status": "BASELINE",
+    "source": "N2.6/51B",
+    "limit_proposed": "nguồn linh tính hữu hạn",
+    "existence_proposed": "Linh tính phát sinh từ vật chất",
+    "advantage_proposed": "Biến đổi theo môi trường linh khí",
+    "ecology_limit_proposed": "Mất vật dẫn có thể suy yếu"
+  },
+  {
+    "id": "RACE-008",
+    "name": "Thảo Mộc",
+    "status": "BASELINE",
+    "source": "N2.6/51B",
+    "limit_proposed": "sinh trưởng phụ thuộc môi trường",
+    "existence_proposed": "Thực vật linh tính",
+    "advantage_proposed": "Tích sinh cơ lâu dài",
+    "ecology_limit_proposed": "Phụ thuộc thổ nhưỡng, chu kỳ"
+  },
+  {
+    "id": "RACE-009",
+    "name": "Khí Linh",
+    "status": "BASELINE",
+    "source": "N2.6/51B",
+    "limit_proposed": "có vật dẫn, không mặc định trung thành",
+    "existence_proposed": "Ý thức nảy sinh từ khí vật",
+    "advantage_proposed": "Tận dụng cấu trúc vật dẫn",
+    "ecology_limit_proposed": "Hư vật dẫn có thể mất ký ức"
+  },
+  {
+    "id": "RACE-010",
+    "name": "Tinh",
+    "status": "BASELINE",
+    "source": "N2.6/51B",
+    "limit_proposed": "cấu trúc tinh thể có thể vỡ",
+    "existence_proposed": "Vật chất kết tinh làm thân",
+    "advantage_proposed": "Lưu giữ năng lượng có trật tự",
+    "ecology_limit_proposed": "Dễ nứt nếu quy luật mất ổn định"
+  },
+  {
+    "id": "RACE-011",
+    "name": "Quỷ",
+    "status": "BASELINE",
+    "source": "N2.6/51B",
+    "limit_proposed": "cần duy trì hồn thể",
+    "existence_proposed": "Hồn thể có nhiều cấu trúc",
+    "advantage_proposed": "Có thể tồn tại không cần thân vật chất",
+    "ecology_limit_proposed": "Cần nguồn neo hoặc nuôi hồn"
+  },
+  {
+    "id": "RACE-012",
+    "name": "Mộng",
+    "status": "BASELINE",
+    "source": "N2.6/51B",
+    "limit_proposed": "phụ thuộc mộng hoặc điểm neo",
+    "existence_proposed": "Sinh mệnh phụ thuộc miền mộng",
+    "advantage_proposed": "Tương tác qua trạng thái mộng",
+    "ecology_limit_proposed": "Không tự vận hành trong hiện thực"
+  },
+  {
+    "id": "RACE-013",
+    "name": "Niệm",
+    "status": "BASELINE",
+    "source": "N2.6/51B",
+    "limit_proposed": "ý niệm đổi có thể đổi bản chất",
+    "existence_proposed": "Hình thành hoặc nuôi dưỡng từ niệm",
+    "advantage_proposed": "Tận dụng mạng lưới niệm lực",
+    "ecology_limit_proposed": "Niềm tin đổi làm nguồn thay đổi"
+  },
+  {
+    "id": "RACE-014",
+    "name": "Huyễn",
+    "status": "BASELINE",
+    "source": "N2.6/51B",
+    "limit_proposed": "nhận thức không đồng nghĩa thực tại",
+    "existence_proposed": "Sinh mệnh gắn nhận thức",
+    "advantage_proposed": "Biến đổi biểu hiện đối với người quan sát",
+    "ecology_limit_proposed": "Không tùy ý thay thực tại"
+  },
+  {
+    "id": "RACE-015",
+    "name": "Thần",
+    "status": "BASELINE",
+    "source": "N2.6/51B",
+    "limit_proposed": "quyền bẩm sinh có phạm vi",
+    "existence_proposed": "Quyền hạn bẩm sinh hoặc được công nhận",
+    "advantage_proposed": "Tương tác luật trong miền quyền",
+    "ecology_limit_proposed": "Quyền có thể mất và giới hạn"
+  },
+  {
+    "id": "RACE-016",
+    "name": "Cổ",
+    "status": "BASELINE",
+    "source": "N2.6/51B",
+    "limit_proposed": "lịch sử lâu không bảo đảm mạnh",
+    "existence_proposed": "Nhiều huyết hệ có truyền thừa lâu đời",
+    "advantage_proposed": "Tài sản, tri thức tích lũy",
+    "ecology_limit_proposed": "Cổ xưa không mặc định mạnh"
+  },
+  {
+    "id": "RACE-017",
+    "name": "Đạo Sinh",
+    "status": "BASELINE",
+    "source": "N2.6/51B",
+    "limit_proposed": "phụ thuộc quy luật sinh thành",
+    "existence_proposed": "Hình thành từ pháp tắc cụ thể",
+    "advantage_proposed": "Tương thích cao với đạo nguồn",
+    "ecology_limit_proposed": "Có nguy cơ suy yếu ngoài miền"
+  },
+  {
+    "id": "RACE-018",
+    "name": "Giới Linh",
+    "status": "BASELINE",
+    "source": "N2.6/51B",
+    "limit_proposed": "gắn căn nguyên giới",
+    "existence_proposed": "Căn nguyên gắn với giới",
+    "advantage_proposed": "Duy trì và cảm nhận môi trường bản địa",
+    "ecology_limit_proposed": "Giới suy tàn ảnh hưởng sinh mệnh"
+  },
+  {
+    "id": "RACE-019",
+    "name": "Hư",
+    "status": "BASELINE",
+    "source": "N2.6/51B",
+    "limit_proposed": "phi vật chất vẫn cần điều kiện tồn tại",
+    "existence_proposed": "Cấu trúc phi vật chất đa dạng",
+    "advantage_proposed": "Có thể tránh một số tương tác vật lý",
+    "ecology_limit_proposed": "Vẫn chịu tương tác phù hợp căn nguyên"
+  },
+  {
+    "id": "RACE-020",
+    "name": "Ký Sinh",
+    "status": "BASELINE",
+    "source": "N2.6/51B",
+    "limit_proposed": "vật chủ có thể kháng",
+    "existence_proposed": "Tồn tại qua vật chủ hoặc cấu trúc khác",
+    "advantage_proposed": "Thích nghi với vật dẫn",
+    "ecology_limit_proposed": "Có thể bị vật chủ từ chối"
+  },
+  {
+    "id": "RACE-021",
+    "name": "Vô Diện",
+    "status": "BASELINE",
+    "source": "N2.6/51B",
+    "limit_proposed": "thay dạng có giá",
+    "existence_proposed": "Hình thái và danh tính linh hoạt",
+    "advantage_proposed": "Mô phỏng dấu hiệu bề ngoài",
+    "ecology_limit_proposed": "Không tự sao chép bản ngã"
+  },
+  {
+    "id": "RACE-022",
+    "name": "Thực Đạo",
+    "status": "BASELINE",
+    "source": "N2.6/51B",
+    "limit_proposed": "tiêu hóa giới hạn",
+    "existence_proposed": "Tiêu hóa nhóm cấu trúc đạo pháp",
+    "advantage_proposed": "Khai thác quy luật tương thích",
+    "ecology_limit_proposed": "Xung đột có thể gây đồng hóa"
+  },
+  {
+    "id": "RACE-023",
+    "name": "Vong Danh",
+    "status": "BASELINE",
+    "source": "N2.6/51B",
+    "limit_proposed": "lộ danh tính làm mất bảo hộ",
+    "existence_proposed": "Danh tính được che khỏi một số luật",
+    "advantage_proposed": "Giữ liên kết tồn tại riêng",
+    "ecology_limit_proposed": "Dấu xác thực có thể khiến luật tác động"
+  },
+  {
+    "id": "RACE-024",
+    "name": "Vô Danh Dị Chủng",
+    "status": "BASELINE",
+    "source": "N2.6/51B",
+    "limit_proposed": "chưa phân loại",
+    "existence_proposed": "Chưa phân loại",
+    "advantage_proposed": "Chỉ mô tả theo quan sát",
+    "ecology_limit_proposed": "Không tự coi mạnh hơn tất cả"
+  }
+]

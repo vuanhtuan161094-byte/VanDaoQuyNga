@@ -1,0 +1,252 @@
+[
+  {
+    "id": "ITEM-001",
+    "status": "DRAFT",
+    "source": "CH1–3",
+    "name": "Dao đào thuốc",
+    "grade": "Phàm khí",
+    "effect": "Thép tốt, chuôi vải, bao da",
+    "holder": "Mạc giao CH3; chưa xác định tặng hay cho mượn",
+    "limit": "Không phải pháp bảo"
+  },
+  {
+    "id": "ITEM-002",
+    "status": "DRAFT",
+    "source": "CH1–3",
+    "name": "Cân thuốc",
+    "grade": "Phàm khí",
+    "effect": "Đồng, quả cân",
+    "holder": "Hồi Xuân Đường",
+    "limit": "Cần hiệu chuẩn"
+  },
+  {
+    "id": "ITEM-003",
+    "status": "DRAFT",
+    "source": "CH1–3",
+    "name": "Giỏ tre",
+    "grade": "Phàm khí",
+    "effect": "Đựng thuốc",
+    "holder": "C001 sử dụng",
+    "limit": "Không giữ linh lực"
+  },
+  {
+    "id": "ITEM-004",
+    "status": "DRAFT",
+    "source": "CH1–3",
+    "name": "Thẻ phường đốn củi bị sứt",
+    "grade": "Phàm khí",
+    "effect": "Tên Lương Đại Hải, số 17",
+    "holder": "Người bệnh giữ CH2",
+    "limit": "Không tự chứng minh danh tính"
+  },
+  {
+    "id": "ITEM-005",
+    "status": "DRAFT",
+    "source": "CH1–3",
+    "name": "Thẻ phường nguyên góc",
+    "grade": "Phàm khí",
+    "effect": "Tên Lương Đại Hải",
+    "holder": "Mạc giữ CH3",
+    "limit": "Mặt sau chưa thấy"
+  },
+  {
+    "id": "ITEM-006",
+    "status": "BASELINE",
+    "source": "N2.5",
+    "name": "Vô Sinh Quan",
+    "grade": "Chưa định cấp",
+    "effect": "Giữ trạng thái tồn tại",
+    "holder": "Chưa cấp cho ai",
+    "limit": "Bản ngã có thể biến đổi"
+  },
+  {
+    "id": "ITEM-007",
+    "status": "BASELINE",
+    "source": "N2.5",
+    "name": "Vạn Tướng Diện",
+    "grade": "Chưa định cấp",
+    "effect": "Mô phỏng đặc trưng",
+    "holder": "Chưa cấp cho ai",
+    "limit": "Nhiễm ký ức"
+  },
+  {
+    "id": "ITEM-008",
+    "status": "BASELINE",
+    "source": "N2.5",
+    "name": "Vấn Mệnh Đăng",
+    "grade": "Chưa định cấp",
+    "effect": "Truy tìm căn nguyên",
+    "holder": "Chưa cấp cho ai",
+    "limit": "Tốn liên hệ, có thể phản dò"
+  },
+  {
+    "id": "ITEM-009",
+    "status": "BASELINE",
+    "source": "N2.5",
+    "name": "Vô Tự Bi",
+    "grade": "Chưa định cấp",
+    "effect": "Dấu lịch sử bị xóa",
+    "holder": "Chưa cấp cho ai",
+    "limit": "Không chắc cùng dòng lịch sử"
+  },
+  {
+    "id": "ITEM-010",
+    "status": "BASELINE",
+    "source": "N2.5",
+    "name": "Tàng Thiên Hồ",
+    "grade": "Chưa định cấp",
+    "effect": "Bảo tồn nguồn xung đột",
+    "holder": "Chưa cấp cho ai",
+    "limit": "Không vô hạn"
+  },
+  {
+    "id": "ITEM-011",
+    "status": "PROPOSED",
+    "source": "N4",
+    "name": "Pháp y sơ chế",
+    "grade": "Pháp khí",
+    "effect": "Hộ thân",
+    "holder": "Chưa xuất hiện",
+    "limit": "Tiêu hao, hư hỏng"
+  },
+  {
+    "id": "ITEM-012",
+    "status": "PROPOSED",
+    "source": "N4",
+    "name": "Túi trữ vật sơ chế",
+    "grade": "Pháp khí",
+    "effect": "Lưu trữ",
+    "holder": "Chưa xuất hiện",
+    "limit": "Thể tích hữu hạn, không chứa sinh vật sống mặc định"
+  },
+  {
+    "id": "ITEM-013",
+    "status": "PROPOSED",
+    "source": "N4",
+    "name": "Đan lô đất linh",
+    "grade": "Pháp khí",
+    "effect": "Luyện đan",
+    "holder": "Chưa xuất hiện",
+    "limit": "Cần nguồn lực, vật liệu phù hợp"
+  },
+  {
+    "id": "ITEM-014",
+    "status": "PROPOSED",
+    "source": "N4",
+    "name": "Trận bàn trấn tức",
+    "grade": "Pháp khí",
+    "effect": "Ổn định trường khí cục bộ",
+    "holder": "Chưa xuất hiện",
+    "limit": "Có trận nhãn, hao lực"
+  },
+  {
+    "id": "ITEM-015",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Thanh Đồng Dược Cữu",
+    "grade": "Phàm khí",
+    "effect": "Nghiền và phân loại thuốc",
+    "condition": "Khô sạch, dụng cụ riêng theo mẫu",
+    "limit": "Không luyện hóa linh lực",
+    "material_ref": "MAT-003"
+  },
+  {
+    "id": "ITEM-016",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Phong Dược Hạp",
+    "grade": "Pháp khí",
+    "effect": "Giảm mất ẩm trong vận chuyển",
+    "condition": "Niêm phong và kiểm tra định kỳ",
+    "limit": "Không dừng lão hóa",
+    "material_ref": "MAT-004"
+  },
+  {
+    "id": "ITEM-017",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Tầm Khí Bàn",
+    "grade": "Pháp khí",
+    "effect": "Báo chênh linh khí gần",
+    "condition": "Hiệu chuẩn ở nơi sạch nhiễu",
+    "limit": "Không xác định nguyên nhân",
+    "material_ref": "MAT-006"
+  },
+  {
+    "id": "ITEM-018",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Bích Thủy Chung",
+    "grade": "Linh khí",
+    "effect": "Chứa linh dịch ít phản ứng",
+    "condition": "Không trộn nguồn xung đột",
+    "limit": "Nứt nếu quá tải",
+    "material_ref": "MAT-006"
+  },
+  {
+    "id": "ITEM-019",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Hộ Mạch Hoàn",
+    "grade": "Pháp khí",
+    "effect": "Phân tán dao động pháp lực cục bộ",
+    "condition": "Kích thước vừa cổ tay, nguồn lực phù hợp",
+    "limit": "Không chữa kinh mạch",
+    "material_ref": "MAT-005"
+  },
+  {
+    "id": "ITEM-020",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Xích Văn Lô",
+    "grade": "Linh khí",
+    "effect": "Duy trì nhiệt luyện đan",
+    "condition": "Nguồn hỏa đã ổn định",
+    "limit": "Cần thay lớp lót sau nhiều lần",
+    "material_ref": "MAT-007"
+  },
+  {
+    "id": "ITEM-021",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Thạch Vân Thuẫn",
+    "grade": "Pháp khí",
+    "effect": "Tản lực đòn trực diện",
+    "condition": "Có điểm tựa",
+    "limit": "Yếu trước hồn thuật",
+    "material_ref": "MAT-005"
+  },
+  {
+    "id": "ITEM-022",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Linh Âm Châm",
+    "grade": "Pháp khí",
+    "effect": "Ghi một đoạn dao động âm",
+    "condition": "Vật dẫn không nhiễu",
+    "limit": "Không xác nhận người phát âm",
+    "material_ref": "MAT-006"
+  },
+  {
+    "id": "ITEM-023",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Hồn Tức Kính",
+    "grade": "Bảo khí",
+    "effect": "Phản chiếu dấu hồn lực",
+    "condition": "Mẫu đối chiếu và người có thần thức",
+    "limit": "Không biết ký ức thật",
+    "material_ref": "MAT-009"
+  },
+  {
+    "id": "ITEM-024",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Giới Neo Toa",
+    "grade": "Huyền bảo",
+    "effect": "Giữ một điểm neo không gian",
+    "condition": "Điểm neo đã xác lập",
+    "limit": "Mất neo không tự tìm đường",
+    "material_ref": "MAT-008"
+  }
+]

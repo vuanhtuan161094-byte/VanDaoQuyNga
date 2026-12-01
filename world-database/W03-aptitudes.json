@@ -1,0 +1,218 @@
+[
+  {
+    "id": "APT-001",
+    "status": "BASELINE",
+    "source": "N2.4; hồ sơ đầu C001",
+    "name": "Ngũ hành tạp linh căn",
+    "effect": "Hấp thụ nhiều thuộc tính",
+    "condition": "Tương thích thấp, cần cân bằng",
+    "limit": "Không mặc định đa căn yếu"
+  },
+  {
+    "id": "APT-002",
+    "status": "BASELINE",
+    "source": "N2.4; hồ sơ đầu C001",
+    "name": "Kinh mạch hẹp",
+    "effect": "Dẫn khí hạn chế",
+    "condition": "Phải thích nghi dần",
+    "limit": "Quá tải gây tổn thương"
+  },
+  {
+    "id": "APT-003",
+    "status": "BASELINE",
+    "source": "N2.4; hồ sơ đầu C001",
+    "name": "Đan điền Hạ phẩm",
+    "effect": "Dự trữ thấp",
+    "condition": "Luyện hóa phù hợp",
+    "limit": "Không tự mở rộng vô hạn"
+  },
+  {
+    "id": "APT-004",
+    "status": "BASELINE",
+    "source": "N2.4; hồ sơ đầu C001",
+    "name": "Phàm thể suy nhược",
+    "effect": "Thân thể thường",
+    "condition": "Dinh dưỡng và nghỉ",
+    "limit": "Không phải huyết mạch bí mật"
+  },
+  {
+    "id": "APT-005",
+    "status": "BASELINE",
+    "source": "N2.4; hồ sơ đầu C001",
+    "name": "Vạn Độc Linh Thể",
+    "effect": "Thích nghi độc",
+    "condition": "Tiếp xúc phù hợp",
+    "limit": "Tích độc"
+  },
+  {
+    "id": "APT-006",
+    "status": "BASELINE",
+    "source": "N2.4; hồ sơ đầu C001",
+    "name": "Cửu Âm Huyền Thể",
+    "effect": "Tương thích âm",
+    "condition": "Cân bằng sinh cơ",
+    "limit": "Mất cân bằng"
+  },
+  {
+    "id": "APT-007",
+    "status": "BASELINE",
+    "source": "N2.4; hồ sơ đầu C001",
+    "name": "Bất Diệt Huyết Thể",
+    "effect": "Tái sinh",
+    "condition": "Đủ huyết nguyên",
+    "limit": "Hao căn nguyên"
+  },
+  {
+    "id": "APT-008",
+    "status": "BASELINE",
+    "source": "N2.4; hồ sơ đầu C001",
+    "name": "Phệ Linh Ma Thể",
+    "effect": "Tiếp nhận năng lượng",
+    "condition": "Có khả năng tiêu hóa",
+    "limit": "Xung đột"
+  },
+  {
+    "id": "APT-009",
+    "status": "BASELINE",
+    "source": "N2.4; hồ sơ đầu C001",
+    "name": "Vô Tướng Linh Thể",
+    "effect": "Thích nghi",
+    "condition": "Căn nguyên ổn định",
+    "limit": "Bản chất bất ổn"
+  },
+  {
+    "id": "APT-010",
+    "status": "BASELINE",
+    "source": "N2.4; hồ sơ đầu C001",
+    "name": "Mộng Sinh Đạo Thể",
+    "effect": "Tiếp xúc mộng",
+    "condition": "Neo bản ngã",
+    "limit": "Lẫn thực tại"
+  },
+  {
+    "id": "APT-011",
+    "status": "BASELINE",
+    "source": "N2.4; hồ sơ đầu C001",
+    "name": "Thất Mệnh Quỷ Thể",
+    "effect": "Duy trì sinh mệnh",
+    "condition": "Có vật dẫn",
+    "limit": "Mỗi lần mất một phần căn nguyên"
+  },
+  {
+    "id": "APT-012",
+    "status": "BASELINE",
+    "source": "N2.4; hồ sơ đầu C001",
+    "name": "Hỗn Nguyên Đạo Thể",
+    "effect": "Dung nạp đa nguồn",
+    "condition": "Tài nguyên lớn",
+    "limit": "Xung đột nguồn lực"
+  },
+  {
+    "id": "APT-013",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Kim thủy tương sinh căn",
+    "effect": "Ổn định chuyển hóa kim–thủy",
+    "condition": "Cần pháp môn cân bằng hai nguồn",
+    "limit": "Xung đột khi nạp hỏa quá nhanh"
+  },
+  {
+    "id": "APT-014",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Hỏa mộc lệch căn",
+    "effect": "Hỏa được mộc nuôi nhưng mộc suy",
+    "condition": "Tuần hoàn có nhánh bổ mộc",
+    "limit": "Không mặc định tư chất cao"
+  },
+  {
+    "id": "APT-015",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Hư tức căn",
+    "effect": "Cảm ứng khe không gian",
+    "condition": "Cần điểm neo thật",
+    "limit": "Rối phương vị nếu mất neo"
+  },
+  {
+    "id": "APT-016",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Thính niệm hồn",
+    "effect": "Phân biệt nhịp niệm lực",
+    "condition": "Cần nguồn tín hiệu gần",
+    "limit": "Không đọc nội dung suy nghĩ"
+  },
+  {
+    "id": "APT-017",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Thiết cốt thể",
+    "effect": "Chịu lực cơ học tốt",
+    "condition": "Dinh dưỡng khoáng và luyện thể",
+    "limit": "Trọng lượng cao, dễ mất linh hoạt"
+  },
+  {
+    "id": "APT-018",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Hàn tủy thể",
+    "effect": "Duy trì thân nhiệt trong lạnh",
+    "condition": "Cần cân bằng dương khí",
+    "limit": "Bất lợi vùng nóng kéo dài"
+  },
+  {
+    "id": "APT-019",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Tàng huyết mạch",
+    "effect": "Giảm thất thoát tinh huyết",
+    "condition": "Khai mở từng phần",
+    "limit": "Tắc lưu thông nếu cưỡng ép"
+  },
+  {
+    "id": "APT-020",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Phong cốt mạch",
+    "effect": "Thân pháp linh hoạt",
+    "condition": "Đường khí ổn định",
+    "limit": "Kém chịu chấn động trực diện"
+  },
+  {
+    "id": "APT-021",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Thạch tâm mạch",
+    "effect": "Kháng nhiễu nhận thức cục bộ",
+    "condition": "Tự rèn thói quen kiểm chứng",
+    "limit": "Khó đổi mô hình đã quen"
+  },
+  {
+    "id": "APT-022",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Song tức linh căn",
+    "effect": "Luân phiên hai nguồn khí",
+    "condition": "Phải có chu kỳ nghỉ",
+    "limit": "Không duy trì cả hai vô hạn"
+  },
+  {
+    "id": "APT-023",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Tĩnh thức thiên phú",
+    "effect": "Giữ tập trung trong tạp âm",
+    "condition": "Ngủ đủ và luyện ý",
+    "limit": "Không miễn nhiễm hồn thuật"
+  },
+  {
+    "id": "APT-024",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Hồi nguyên thể",
+    "effect": "Phục hồi sau tiêu hao nhẹ",
+    "condition": "Có nguồn dinh dưỡng",
+    "limit": "Không chữa căn cơ tổn hại"
+  }
+]

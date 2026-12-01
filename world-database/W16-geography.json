@@ -1,0 +1,299 @@
+[
+  {
+    "id": "LOC-000",
+    "name": "Chư Thiên Trùng Giới",
+    "type": "Hệ quy chiếu",
+    "parent_ref": "",
+    "facts": "Nhiều nguồn gốc; không có bản đồ toàn tri",
+    "status": "APPROVED",
+    "source": "13E/14C/90B"
+  },
+  {
+    "id": "LOC-001",
+    "status": "BASELINE",
+    "source": "N2.3/N2.6; CH1–3",
+    "name": "Thanh Huyền Giới",
+    "type": "Tiểu giới",
+    "parent_ref": "LOC-000",
+    "facts": "Bề ngoài truyền thống, sâu xa chưa chốt"
+  },
+  {
+    "id": "LOC-002",
+    "status": "BASELINE",
+    "source": "N2.3/N2.6; CH1–3",
+    "name": "Trung Thổ",
+    "type": "Vùng",
+    "parent_ref": "LOC-001",
+    "facts": "Tiên triều và học cung"
+  },
+  {
+    "id": "LOC-003",
+    "status": "BASELINE",
+    "source": "N2.3/N2.6; CH1–3",
+    "name": "Đông Châu",
+    "type": "Vùng",
+    "parent_ref": "LOC-001",
+    "facts": "Quốc gia, thương mại, tông môn"
+  },
+  {
+    "id": "LOC-004",
+    "status": "BASELINE",
+    "source": "N2.3/N2.6; CH1–3",
+    "name": "Nam Cương",
+    "type": "Vùng",
+    "parent_ref": "LOC-001",
+    "facts": "Yêu tộc, dược độc"
+  },
+  {
+    "id": "LOC-005",
+    "status": "BASELINE",
+    "source": "N2.3/N2.6; CH1–3",
+    "name": "Tây Mạc",
+    "type": "Vùng",
+    "parent_ref": "LOC-001",
+    "facts": "Thần đạo, cổ tích"
+  },
+  {
+    "id": "LOC-006",
+    "status": "BASELINE",
+    "source": "N2.3/N2.6; CH1–3",
+    "name": "Bắc Hoang",
+    "type": "Vùng",
+    "parent_ref": "LOC-001",
+    "facts": "Cổ tộc và vùng cấm"
+  },
+  {
+    "id": "LOC-007",
+    "status": "BASELINE",
+    "source": "N2.3/N2.6; CH1–3",
+    "name": "Ngoại Hải",
+    "type": "Vùng",
+    "parent_ref": "LOC-001",
+    "facts": "Hải tộc, quần đảo"
+  },
+  {
+    "id": "LOC-008",
+    "status": "BASELINE",
+    "source": "N2.3/N2.6; CH1–3",
+    "name": "Địa Uyên",
+    "type": "Tầng không gian",
+    "parent_ref": "LOC-001",
+    "facts": "Dưới đất, biên chưa xác minh"
+  },
+  {
+    "id": "LOC-009",
+    "status": "BASELINE",
+    "source": "N2.3/N2.6; CH1–3",
+    "name": "Ẩn Giới",
+    "type": "Tầng thực tại",
+    "parent_ref": "LOC-001",
+    "facts": "Không đồng nhất địa lý vật chất"
+  },
+  {
+    "id": "LOC-010",
+    "status": "DRAFT",
+    "source": "N2.3/N2.6; CH1–3",
+    "name": "Thanh Hà Trấn",
+    "type": "Trấn",
+    "parent_ref": "LOC-003",
+    "facts": "Nơi mở đầu, quốc hiệu chưa chốt"
+  },
+  {
+    "id": "LOC-011",
+    "status": "DRAFT",
+    "source": "N2.3/N2.6; CH1–3",
+    "name": "Hồi Xuân Đường",
+    "type": "Dược đường",
+    "parent_ref": "LOC-010",
+    "facts": "Cuối phố Nam; sân và sáu gian"
+  },
+  {
+    "id": "LOC-012",
+    "status": "DRAFT",
+    "source": "N2.3/N2.6; CH1–3",
+    "name": "Chợ Đông",
+    "type": "Chợ",
+    "parent_ref": "LOC-010",
+    "facts": "Dược liệu, bờ sông, bến đò"
+  },
+  {
+    "id": "LOC-013",
+    "status": "DRAFT",
+    "source": "N2.3/N2.6; CH1–3",
+    "name": "Y quán Tô Thanh Ly",
+    "type": "Y quán",
+    "parent_ref": "LOC-010",
+    "facts": "Phố Đông, phòng phía sau"
+  },
+  {
+    "id": "LOC-014",
+    "status": "DRAFT",
+    "source": "N2.3/N2.6; CH1–3",
+    "name": "Khách điếm Vĩnh An",
+    "type": "Khách điếm",
+    "parent_ref": "LOC-010",
+    "facts": "Cuối phố Đông, phòng cuối tầng hai"
+  },
+  {
+    "id": "LOC-015",
+    "status": "DRAFT",
+    "source": "N2.3/N2.6; CH1–3",
+    "name": "Thôn Thượng Lâm",
+    "type": "Thôn",
+    "parent_ref": "LOC-003",
+    "facts": "Quê Lương, đường phía bắc; khoảng cách chưa biết"
+  },
+  {
+    "id": "LOC-016",
+    "status": "DRAFT",
+    "source": "N2.3/N2.6; CH1–3",
+    "name": "Cầu Bạch Thạch",
+    "type": "Cầu",
+    "parent_ref": "LOC-003",
+    "facts": "Trên đường lớn phía bắc, có bãi cát dưới cầu"
+  },
+  {
+    "id": "LOC-017",
+    "status": "DRAFT",
+    "source": "N2.3/N2.6; CH1–3",
+    "name": "Núi Hắc Tùng",
+    "type": "Núi",
+    "parent_ref": "LOC-003",
+    "facts": "Theo Phùng: cửa bắc sáu dặm đến hòe rồi rẽ trái; lời kể chưa xác minh"
+  },
+  {
+    "id": "LOC-018",
+    "status": "DRAFT",
+    "source": "N2.3/N2.6; CH1–3",
+    "name": "Nghĩa địa phía tây",
+    "type": "Nghĩa địa",
+    "parent_ref": "LOC-010",
+    "facts": "Thi thể được báo chôn tạm"
+  },
+  {
+    "id": "LOC-019",
+    "status": "BASELINE",
+    "source": "N2.3/N2.6; CH1–3",
+    "name": "Hắc thị",
+    "type": "Địa điểm chưa lộ",
+    "parent_ref": "LOC-010",
+    "facts": "Chưa ấn định vị trí"
+  },
+  {
+    "id": "LOC-020",
+    "status": "DRAFT",
+    "source": "N2.3/N2.6; CH1–3",
+    "name": "Cửa Đông",
+    "type": "Cổng",
+    "parent_ref": "LOC-010",
+    "facts": "Lối xe lừa ra đồng ruộng"
+  },
+  {
+    "id": "LOC-021",
+    "status": "DRAFT",
+    "source": "N2.3/N2.6; CH1–3",
+    "name": "Bãi thuốc trên sườn đồi",
+    "type": "Bãi thuốc",
+    "parent_ref": "LOC-003",
+    "facts": "Đường vòng từ cửa Đông; cách chỗ buộc lừa khoảng nửa dặm theo Phùng"
+  },
+  {
+    "id": "LOC-022",
+    "status": "DRAFT",
+    "source": "N2.3/N2.6; CH1–3",
+    "name": "Bến đò",
+    "type": "Bến",
+    "parent_ref": "LOC-012",
+    "facts": "Phùng bán thuốc, hẹn gặp ngày 16 tháng tám"
+  },
+  {
+    "id": "LOC-023",
+    "status": "DRAFT",
+    "source": "N2.3/N2.6; CH1–3",
+    "name": "Quán nước ven sông",
+    "type": "Quán",
+    "parent_ref": "LOC-012",
+    "facts": "Bùi và Thần Vũ nói chuyện"
+  },
+  {
+    "id": "LOC-024",
+    "status": "DRAFT",
+    "source": "N2.3/N2.6; CH1–3",
+    "name": "Bãi cát chân cầu",
+    "type": "Bãi",
+    "parent_ref": "LOC-016",
+    "facts": "Nơi được báo tìm thấy thi thể"
+  },
+  {
+    "id": "LOC-025",
+    "status": "DRAFT",
+    "source": "N2.3/N2.6; CH1–3",
+    "name": "Gian phòng Thần Vũ",
+    "type": "Phòng",
+    "parent_ref": "LOC-011",
+    "facts": "Cạnh kho củi, giường, bàn, hòm"
+  },
+  {
+    "id": "LOC-026",
+    "status": "DRAFT",
+    "source": "N2.3/N2.6; CH1–3",
+    "name": "Phòng cuối tầng hai Vĩnh An",
+    "type": "Phòng",
+    "parent_ref": "LOC-014",
+    "facts": "Lương ở tạm, đã rời theo lời Mạc"
+  },
+  {
+    "id": "LOC-028",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Đường ruộng cửa Đông",
+    "type": "Đường",
+    "parent_ref": "LOC-010",
+    "facts": "Nối cổng Đông và gò đồi; xe lừa đi được tùy mưa"
+  },
+  {
+    "id": "LOC-029",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Gò nhìn cầu Bạch Thạch",
+    "type": "Điểm cao",
+    "parent_ref": "LOC-003",
+    "facts": "Nhìn thấy cầu từ xa; không xác định khoảng cách tuyệt đối"
+  },
+  {
+    "id": "LOC-030",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Phố Nam",
+    "type": "Phố",
+    "parent_ref": "LOC-010",
+    "facts": "Dược đường cuối phố, lối xe củi"
+  },
+  {
+    "id": "LOC-031",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Phố Đông",
+    "type": "Phố",
+    "parent_ref": "LOC-010",
+    "facts": "Y quán, khách điếm, chợ; chưa xác lập thứ tự nhà"
+  },
+  {
+    "id": "LOC-032",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Bến gạo Bùi gia",
+    "type": "Bến hàng",
+    "parent_ref": "LOC-010",
+    "facts": "Đề xuất địa điểm trung chuyển; chưa ấn định tọa độ"
+  },
+  {
+    "id": "LOC-033",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Trạm kiểm vận phía bắc",
+    "type": "Trạm",
+    "parent_ref": "LOC-016",
+    "facts": "Kiểm hàng khi có lệnh phong cầu; không phải hệ thống kiểm soát mọi đường vòng"
+  }
+]

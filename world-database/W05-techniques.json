@@ -1,0 +1,212 @@
+[
+  {
+    "id": "TECH-001",
+    "status": "PROPOSED",
+    "source": "N4.1–N4.10",
+    "name": "Dẫn khí nhập thể",
+    "type": "Phương thức cơ bản",
+    "condition": "Cảm ứng được khí",
+    "limit": "Chưa tạo pháp lực ổn định",
+    "realm_ref": "REALM-001"
+  },
+  {
+    "id": "TECH-002",
+    "status": "PROPOSED",
+    "source": "N4.1–N4.10",
+    "name": "Tuần hoàn pháp lực",
+    "type": "Khí tu",
+    "condition": "Căn cơ chịu tải",
+    "limit": "Cạn pháp lực",
+    "realm_ref": "REALM-002"
+  },
+  {
+    "id": "TECH-003",
+    "status": "PROPOSED",
+    "source": "N4.1–N4.10",
+    "name": "Liễm tức sơ pháp",
+    "type": "Ẩn khí",
+    "condition": "Biết pháp môn",
+    "limit": "Bị dò theo nhân quả hoặc dấu khác",
+    "realm_ref": "REALM-002"
+  },
+  {
+    "id": "TECH-004",
+    "status": "PROPOSED",
+    "source": "N4.1–N4.10",
+    "name": "Hộ thân pháp lực",
+    "type": "Phòng ngự",
+    "condition": "Đủ pháp lực",
+    "limit": "Không miễn thương",
+    "realm_ref": "REALM-002"
+  },
+  {
+    "id": "TECH-005",
+    "status": "PROPOSED",
+    "source": "N4.1–N4.10",
+    "name": "Linh thức sơ dò",
+    "type": "Trinh sát",
+    "condition": "Thần hồn đủ mạnh",
+    "limit": "Phạm vi hữu hạn, bị phản dò",
+    "realm_ref": "REALM-002"
+  },
+  {
+    "id": "TECH-006",
+    "status": "PROPOSED",
+    "source": "N4.1–N4.10",
+    "name": "Phù truyền âm",
+    "type": "Truyền tin",
+    "condition": "Vật dẫn và đích",
+    "limit": "Giới hạn khoảng cách, bị chặn",
+    "realm_ref": "REALM-002"
+  },
+  {
+    "id": "TECH-007",
+    "status": "PROPOSED",
+    "source": "N4.1–N4.10",
+    "name": "Ngự khí sơ pháp",
+    "type": "Điều khiển pháp khí",
+    "condition": "Tương thích và pháp lực",
+    "limit": "Tải và tầm hữu hạn",
+    "realm_ref": "REALM-002"
+  },
+  {
+    "id": "TECH-008",
+    "status": "PROPOSED",
+    "source": "N4.1–N4.10",
+    "name": "Mộc tức dưỡng mạch",
+    "type": "Hỗ trợ căn cơ",
+    "condition": "Tương thích Mộc",
+    "limit": "Không chữa mọi tổn thương",
+    "realm_ref": "REALM-002"
+  },
+  {
+    "id": "TECH-009",
+    "status": "PROPOSED",
+    "source": "N4.1–N4.10",
+    "name": "Huyết mạch cộng tu",
+    "type": "Cộng tu",
+    "condition": "Tương thích và thỏa thuận",
+    "limit": "Xung đột căn nguyên",
+    "realm_ref": "REALM-003"
+  },
+  {
+    "id": "TECH-015",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Thính Phong",
+    "type": "Trinh sát",
+    "condition": "Khí lưu liên tục và nơi ít nhiễu",
+    "limit": "Không nhận diện chính xác qua vách kín",
+    "realm_ref": "REALM-002"
+  },
+  {
+    "id": "TECH-016",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Thủy Kính",
+    "type": "Trinh sát",
+    "condition": "Mặt nước ổn định, đường nhìn phù hợp",
+    "limit": "Ảnh có thể bị phản chiếu sai",
+    "realm_ref": "REALM-002"
+  },
+  {
+    "id": "TECH-017",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Thạch Châm",
+    "type": "Công kích",
+    "condition": "Sỏi đã luyện khí",
+    "limit": "Cạn vật dẫn thì dừng",
+    "realm_ref": "REALM-002"
+  },
+  {
+    "id": "TECH-018",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Trầm Tức",
+    "type": "Liễm tức",
+    "condition": "Giảm vận hành pháp lực và nhịp thở",
+    "limit": "Không che khí tức lúc bộc phát",
+    "realm_ref": "REALM-001"
+  },
+  {
+    "id": "TECH-019",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Khí Tơ",
+    "type": "Điều khiển",
+    "condition": "Mục tiêu nhẹ và đường pháp lực ổn định",
+    "limit": "Dễ đứt khi bị nhiễu",
+    "realm_ref": "REALM-002"
+  },
+  {
+    "id": "TECH-020",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Mộc Giáp",
+    "type": "Phòng ngự",
+    "condition": "Có vật liệu mộc và đủ linh lực",
+    "limit": "Hao kiệt khi chịu đòn liên tục",
+    "realm_ref": "REALM-003"
+  },
+  {
+    "id": "TECH-021",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Tầm Hương",
+    "type": "Truy vết",
+    "condition": "Có mẫu mùi thật",
+    "limit": "Mưa và hỗn mùi làm sai dấu",
+    "realm_ref": "REALM-001"
+  },
+  {
+    "id": "TECH-022",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Linh Hỏa Ôn Lô",
+    "type": "Nghề nghiệp",
+    "condition": "Lô phù hợp, nguồn nhiệt ổn định",
+    "limit": "Không bảo đảm đan thành",
+    "realm_ref": "REALM-002"
+  },
+  {
+    "id": "TECH-023",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Khí Mạch Thăm Chẩn",
+    "type": "Y thuật",
+    "condition": "Tiếp xúc, người bệnh hợp tác",
+    "limit": "Không suy ra bệnh hồn hoặc căn nguyên",
+    "realm_ref": "REALM-002"
+  },
+  {
+    "id": "TECH-024",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Giới Neo",
+    "type": "Không gian",
+    "condition": "Điểm neo đã kiểm chứng",
+    "limit": "Hỏng neo gây mất đường về",
+    "realm_ref": "REALM-007"
+  },
+  {
+    "id": "TECH-025",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Hồn Ảnh Đối Chiếu",
+    "type": "Thần hồn",
+    "condition": "Hai mẫu ký ức độc lập",
+    "limit": "Chỉ phát hiện mâu thuẫn, không chọn sự thật",
+    "realm_ref": "REALM-006"
+  },
+  {
+    "id": "TECH-026",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Đạo Văn Giải Kết",
+    "type": "Đạo thuật",
+    "condition": "Biết mô hình quy luật của kết cấu",
+    "limit": "Không tháo luật ngoài quyền hạn",
+    "realm_ref": "REALM-014"
+  }
+]

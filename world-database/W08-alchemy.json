@@ -1,0 +1,180 @@
+[
+  {
+    "id": "PILL-001",
+    "status": "PROPOSED",
+    "source": "N4.1–N4.10",
+    "name": "Đơn dưỡng suy nhược Hồi Xuân",
+    "type": "Thuốc phàm",
+    "ingredient_ref": "HERB-001",
+    "effect": "Điều dưỡng",
+    "limit": "Không chữa dị tượng mặc định"
+  },
+  {
+    "id": "PILL-002",
+    "status": "PROPOSED",
+    "source": "N4.1–N4.10",
+    "name": "Đơn Lương Đại Hải số 1",
+    "type": "Thuốc phàm, thử nghiệm",
+    "ingredient_ref": "HERB-001",
+    "effect": "Tám vị; bạch tu căn liều cao hơn thường",
+    "limit": "Bảy vị còn lại chưa lộ; CH1"
+  },
+  {
+    "id": "PILL-003",
+    "status": "PROPOSED",
+    "source": "N4.1–N4.10",
+    "name": "Đơn Lương Đại Hải số 2",
+    "type": "Thuốc phàm, thử nghiệm",
+    "effect": "Năm vị, không có bạch tu căn",
+    "limit": "Chưa rõ tác dụng; CH2"
+  },
+  {
+    "id": "PILL-004",
+    "status": "PROPOSED",
+    "source": "N4.1–N4.10",
+    "name": "Tụ khí đan",
+    "type": "Đan hỗ trợ",
+    "ingredient_ref": "HERB-009",
+    "effect": "Hỗ trợ tích khí",
+    "limit": "Không thay căn cơ"
+  },
+  {
+    "id": "PILL-005",
+    "status": "PROPOSED",
+    "source": "N4.1–N4.10",
+    "name": "Dưỡng mạch đan",
+    "type": "Đan hỗ trợ",
+    "ingredient_ref": "HERB-006",
+    "effect": "Ổn định kinh mạch",
+    "limit": "Cần tương thích"
+  },
+  {
+    "id": "PILL-006",
+    "status": "PROPOSED",
+    "source": "N4.1–N4.10",
+    "name": "Trấn hồn đan",
+    "type": "Đan hỗ trợ",
+    "ingredient_ref": "HERB-010",
+    "effect": "Ổn định thần hồn",
+    "limit": "Không khôi phục ký ức tùy ý"
+  },
+  {
+    "id": "PILL-007",
+    "status": "PROPOSED",
+    "source": "N4.1–N4.10",
+    "name": "Thối thể đan",
+    "type": "Đan hỗ trợ",
+    "ingredient_ref": "HERB-011",
+    "effect": "Hỗ trợ thân thể",
+    "limit": "Không miễn tổn thương"
+  },
+  {
+    "id": "PILL-008",
+    "status": "PROPOSED",
+    "source": "N4.1–N4.10",
+    "name": "Hỏa nguyên đan",
+    "type": "Đan hỗ trợ",
+    "ingredient_ref": "HERB-012",
+    "effect": "Bổ sung hỏa tính",
+    "limit": "Xung đột thuộc tính"
+  },
+  {
+    "id": "PILL-009",
+    "status": "PROPOSED",
+    "source": "N4.1–N4.10",
+    "name": "Huyết nguyên đan",
+    "type": "Đan hỗ trợ",
+    "ingredient_ref": "HERB-015",
+    "effect": "Nghiên cứu huyết nguyên",
+    "limit": "Không tự đổi huyết thống"
+  },
+  {
+    "id": "PILL-010",
+    "status": "PROPOSED",
+    "source": "N4.1–N4.10",
+    "name": "Kháng dị đan",
+    "type": "Đan thử nghiệm",
+    "effect": "Giảm một dạng dị hóa xác định",
+    "limit": "Không chữa mọi quỷ dị"
+  },
+  {
+    "id": "PILL-011",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Tĩnh Niệm Hoàn",
+    "type": "Đan dưỡng hồn",
+    "ingredient_ref": "HERB-021",
+    "effect": "Hỗ trợ tập trung trong luyện hồn",
+    "limit": "Không chữa hồn tổn, cần nghỉ"
+  },
+  {
+    "id": "PILL-012",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Thanh Tủy Tán",
+    "type": "Dược tán dưỡng mạch",
+    "ingredient_ref": "HERB-017",
+    "effect": "Hỗ trợ ổn định dòng pháp lực",
+    "limit": "Chưa xác định tương thích từng căn"
+  },
+  {
+    "id": "PILL-013",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Hàn Lộ Hoàn",
+    "type": "Đan điều hòa",
+    "ingredient_ref": "HERB-019",
+    "effect": "Giảm hỏa tính quá mức",
+    "limit": "Không dùng thay chẩn đoán"
+  },
+  {
+    "id": "PILL-014",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Bích Dịch Hoàn",
+    "type": "Đan hồi nguyên",
+    "ingredient_ref": "HERB-023",
+    "effect": "Bổ nguồn thủy tính",
+    "limit": "Tốn thời gian luyện hóa"
+  },
+  {
+    "id": "PILL-015",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Ẩn Hương Phấn",
+    "type": "Dược liệu phụ trợ",
+    "ingredient_ref": "HERB-024",
+    "effect": "Giảm dấu mùi trên vật phẩm",
+    "limit": "Không bảo đảm qua linh thức"
+  },
+  {
+    "id": "PILL-016",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Thiết Cốt Hoàn",
+    "type": "Đan luyện thể",
+    "ingredient_ref": "HERB-022",
+    "effect": "Hỗ trợ quá trình dưỡng cốt",
+    "limit": "Không dùng liên tục; tích khoáng"
+  },
+  {
+    "id": "PILL-017",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Huyết Tủy Hoàn",
+    "type": "Đan hồi huyết",
+    "ingredient_ref": "HERB-025",
+    "effect": "Hỗ trợ nguồn tinh huyết",
+    "limit": "Không bổ thọ nguyên trực tiếp"
+  },
+  {
+    "id": "PILL-018",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Ngưng Sa Dịch",
+    "type": "Chất ổn định",
+    "ingredient_ref": "HERB-018",
+    "effect": "Giảm tách lớp linh dịch",
+    "limit": "Không hòa mọi nguồn xung đột"
+  }
+]

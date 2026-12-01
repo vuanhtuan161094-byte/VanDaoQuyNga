@@ -1,0 +1,332 @@
+[
+  {
+    "id": "FAC-001",
+    "status": "DRAFT",
+    "source": "CH1–3; mục tiêu chi tiết có thể là giả thuyết",
+    "name": "Hồi Xuân Đường",
+    "type": "Dược đường",
+    "location_ref": "LOC-011",
+    "goal": "Chữa bệnh, doanh thu, nghiên cứu của Mạc",
+    "limit": "Có hạn chế về tiền và tri thức"
+  },
+  {
+    "id": "FAC-002",
+    "status": "DRAFT",
+    "source": "CH1–3; mục tiêu chi tiết có thể là giả thuyết",
+    "name": "Lý gia",
+    "type": "Gia tộc địa phương",
+    "location_ref": "LOC-010",
+    "goal": "Giữ tài sản và tín dụng",
+    "limit": "Quản sự nợ tiền thuốc CH1"
+  },
+  {
+    "id": "FAC-003",
+    "status": "DRAFT",
+    "source": "CH1–3; mục tiêu chi tiết có thể là giả thuyết",
+    "name": "Chu gia",
+    "type": "Gia tộc địa phương",
+    "location_ref": "LOC-010",
+    "goal": "Thu mua bạch tu căn",
+    "limit": "Động cơ thật chưa lộ; Tô nghi ngờ"
+  },
+  {
+    "id": "FAC-004",
+    "status": "DRAFT",
+    "source": "CH1–3; mục tiêu chi tiết có thể là giả thuyết",
+    "name": "Bùi gia",
+    "type": "Thương nhân",
+    "location_ref": "LOC-010",
+    "goal": "Giao thương lương thực, bảo vệ hàng",
+    "limit": "Hai xe bị giữ; thiếu hai bao muối"
+  },
+  {
+    "id": "FAC-005",
+    "status": "DRAFT",
+    "source": "CH1–3; mục tiêu chi tiết có thể là giả thuyết",
+    "name": "Quan phủ Thanh Hà",
+    "type": "Quan phủ",
+    "location_ref": "LOC-010",
+    "goal": "Trật tự và kiểm soát vận chuyển",
+    "limit": "Phong cầu, không toàn tri"
+  },
+  {
+    "id": "FAC-006",
+    "status": "DRAFT",
+    "source": "CH1–3; mục tiêu chi tiết có thể là giả thuyết",
+    "name": "Phường đốn củi",
+    "type": "Phường nghề",
+    "location_ref": "LOC-010",
+    "goal": "Sổ và thẻ nhận diện",
+    "limit": "Thẻ có thể làm lại"
+  },
+  {
+    "id": "FAC-007",
+    "status": "DRAFT",
+    "source": "CH1–3; mục tiêu chi tiết có thể là giả thuyết",
+    "name": "Dược quán Tô",
+    "type": "Dược đường",
+    "location_ref": "LOC-013",
+    "goal": "Chữa bệnh, nghiên cứu rễ",
+    "limit": "Không biết nguồn chính xác"
+  },
+  {
+    "id": "FAC-008",
+    "status": "BASELINE",
+    "source": "N2.6; CH1–3 (cục bộ)",
+    "name": "Hắc thị Thanh Hà",
+    "type": "Thương mại ngầm",
+    "location_ref": "LOC-019",
+    "goal": "Giao dịch hiếm",
+    "limit": "Chưa xuất hiện"
+  },
+  {
+    "id": "FAC-009",
+    "status": "BASELINE",
+    "source": "N2.6; CH1–3 (cục bộ)",
+    "name": "Đại Ngu Tiên Triều",
+    "type": "Tiên triều",
+    "location_ref": "LOC-002",
+    "goal": "Thống nhất trật tự",
+    "limit": "Tông môn chống tập quyền"
+  },
+  {
+    "id": "FAC-010",
+    "status": "BASELINE",
+    "source": "N2.6; CH1–3 (cục bộ)",
+    "name": "Thái Huyền Đạo Cung",
+    "type": "Chính đạo",
+    "location_ref": "LOC-001",
+    "goal": "Bảo vệ truyền thừa",
+    "limit": "Chia phe phương pháp"
+  },
+  {
+    "id": "FAC-011",
+    "status": "BASELINE",
+    "source": "N2.6; CH1–3 (cục bộ)",
+    "name": "Vạn Sinh Dược Cốc",
+    "type": "Đan đạo",
+    "location_ref": "LOC-001",
+    "goal": "Độc quyền linh dược",
+    "limit": "Tranh cãi cải tạo sinh mệnh"
+  },
+  {
+    "id": "FAC-012",
+    "status": "BASELINE",
+    "source": "N2.6; CH1–3 (cục bộ)",
+    "name": "Huyết La Ma Tông",
+    "type": "Ma đạo",
+    "location_ref": "LOC-001",
+    "goal": "Phát triển huyết mạch",
+    "limit": "Bị bao vây"
+  },
+  {
+    "id": "FAC-013",
+    "status": "BASELINE",
+    "source": "N2.6; CH1–3 (cục bộ)",
+    "name": "Cửu Uyên Minh",
+    "type": "Liên minh dị tu",
+    "location_ref": "LOC-001",
+    "goal": "Khai thác vùng cấm",
+    "limit": "Giấu truyền thừa"
+  },
+  {
+    "id": "FAC-014",
+    "status": "BASELINE",
+    "source": "N2.6; CH1–3 (cục bộ)",
+    "name": "Vạn Bảo Thương Hội",
+    "type": "Thương hội",
+    "location_ref": "LOC-001",
+    "goal": "Thương lộ",
+    "limit": "Phải giữ nhiều đối tác"
+  },
+  {
+    "id": "FAC-015",
+    "status": "BASELINE",
+    "source": "N2.6; CH1–3 (cục bộ)",
+    "name": "Thiên Cơ Các",
+    "type": "Tình báo",
+    "location_ref": "LOC-001",
+    "goal": "Bán tin",
+    "limit": "Bị tin giả, cần trung lập"
+  },
+  {
+    "id": "FAC-016",
+    "status": "BASELINE",
+    "source": "N2.6; CH1–3 (cục bộ)",
+    "name": "Bất Dạ Thành",
+    "type": "Thành tự trị",
+    "location_ref": "LOC-001",
+    "goal": "Giao thương",
+    "limit": "Giữ trật tự đa phe"
+  },
+  {
+    "id": "FAC-017",
+    "status": "BASELINE",
+    "source": "N2.6; CH1–3 (cục bộ)",
+    "name": "Táng Cổ Sơn",
+    "type": "Cổ tộc",
+    "location_ref": "LOC-006",
+    "goal": "Bảo vệ di sản",
+    "limit": "Suy huyết mạch"
+  },
+  {
+    "id": "FAC-018",
+    "status": "BASELINE",
+    "source": "N2.6; CH1–3 (cục bộ)",
+    "name": "Vô Tướng Giáo",
+    "type": "Tổ chức bí mật",
+    "location_ref": "LOC-001",
+    "goal": "Nghiên cứu bản ngã",
+    "limit": "Không toàn tri"
+  },
+  {
+    "id": "FAC-019",
+    "status": "BASELINE",
+    "source": "N2.6; CH1–3 (cục bộ)",
+    "name": "Nam Cương Yêu Đình",
+    "type": "Liên minh yêu tộc",
+    "location_ref": "LOC-004",
+    "goal": "Bảo vệ lãnh thổ",
+    "limit": "Lợi ích nội bộ khác nhau"
+  },
+  {
+    "id": "FAC-020",
+    "status": "BASELINE",
+    "source": "N2.6; CH1–3 (cục bộ)",
+    "name": "Khuyết Thiên Học Cung",
+    "type": "Học phái",
+    "location_ref": "LOC-001",
+    "goal": "Nghiên cứu sai lệch luật",
+    "limit": "Giới hạn tiếp cận dị tượng"
+  },
+  {
+    "id": "FAC-021",
+    "status": "BASELINE",
+    "source": "N2.6; CH1–3 (cục bộ)",
+    "name": "Vạn Giới Thương Đình",
+    "type": "Xuyên giới",
+    "location_ref": "LOC-000",
+    "goal": "Giao dịch tri thức và giới",
+    "limit": "Không giao dịch tự do mọi miền"
+  },
+  {
+    "id": "FAC-022",
+    "status": "BASELINE",
+    "source": "N2.6; CH1–3 (cục bộ)",
+    "name": "Vô Thủy Đạo Đình",
+    "type": "Đạo thống",
+    "location_ref": "LOC-000",
+    "goal": "Thống hợp quy luật",
+    "limit": "Chưa rõ phạm vi"
+  },
+  {
+    "id": "FAC-023",
+    "status": "BASELINE",
+    "source": "N2.6; CH1–3 (cục bộ)",
+    "name": "Chư Thiên Luân Hồi Điện",
+    "type": "Đạo thống",
+    "location_ref": "LOC-000",
+    "goal": "Một số hệ luân hồi",
+    "limit": "Không độc quyền mọi luân hồi"
+  },
+  {
+    "id": "FAC-024",
+    "status": "BASELINE",
+    "source": "N2.6; CH1–3 (cục bộ)",
+    "name": "Tàng Sử Nhân",
+    "type": "Tổ chức",
+    "location_ref": "LOC-000",
+    "goal": "Thu lịch sử thất lạc",
+    "limit": "Không biết toàn bộ lịch sử"
+  },
+  {
+    "id": "FAC-025",
+    "status": "BASELINE",
+    "source": "N2.6; CH1–3 (cục bộ)",
+    "name": "Thiên Đạo Liên Minh",
+    "type": "Liên minh",
+    "location_ref": "LOC-000",
+    "goal": "Hợp tác thiên đạo",
+    "limit": "Quyền hạn khác nhau"
+  },
+  {
+    "id": "FAC-026",
+    "status": "BASELINE",
+    "source": "N2.6; CH1–3 (cục bộ)",
+    "name": "Vạn Linh Sinh Mệnh Viện",
+    "type": "Học phái",
+    "location_ref": "LOC-000",
+    "goal": "Nghiên cứu sinh mệnh",
+    "limit": "Giới hạn căn nguyên"
+  },
+  {
+    "id": "FAC-027",
+    "status": "BASELINE",
+    "source": "N2.6; CH1–3 (cục bộ)",
+    "name": "Vô Danh Chi Hội",
+    "type": "Bí mật",
+    "location_ref": "LOC-000",
+    "goal": "Chưa xác định",
+    "limit": "Không tự gán mọi âm mưu"
+  },
+  {
+    "id": "FAC-028",
+    "status": "BASELINE",
+    "source": "N2.6; CH1–3 (cục bộ)",
+    "name": "Tịch Diệt Đạo Thống",
+    "type": "Đạo thống",
+    "location_ref": "LOC-000",
+    "goal": "Tái sinh qua kết thúc",
+    "limit": "Có đối lập nội bộ"
+  },
+  {
+    "id": "FAC-029",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Hội hái thuốc Đông Châu",
+    "type": "Nghiệp hội",
+    "location_ref": "LOC-003",
+    "goal": "Giữ tuyến thu hái và chia thông tin mùa vụ",
+    "limit": "Nguồn hàng từng người có thể được giữ kín"
+  },
+  {
+    "id": "FAC-030",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Phường thợ đồng Thanh Hà",
+    "type": "Phường nghề",
+    "location_ref": "LOC-010",
+    "goal": "Chế tác cân và dụng cụ, bảo đảm uy tín",
+    "limit": "Không có quyền nhận diện dị vật"
+  },
+  {
+    "id": "FAC-031",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Hội thuyền ven sông",
+    "type": "Liên minh",
+    "location_ref": "LOC-010",
+    "goal": "Duy trì vận chuyển và giá cước",
+    "limit": "Phụ thuộc mực nước, quan phủ"
+  },
+  {
+    "id": "FAC-032",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Đông Châu Dược Hành",
+    "type": "Thương đoàn",
+    "location_ref": "LOC-003",
+    "goal": "Gom dược liệu, ký hợp đồng và bảo quản",
+    "limit": "Không thể độc quyền mọi nguồn"
+  },
+  {
+    "id": "FAC-033",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Liên trại sơn dân",
+    "type": "Liên minh địa phương",
+    "location_ref": "LOC-003",
+    "goal": "Giữ quyền khai thác núi và an toàn đường nhỏ",
+    "limit": "Mỗi trại có lợi ích riêng"
+  }
+]

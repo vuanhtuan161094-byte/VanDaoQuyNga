@@ -1,0 +1,93 @@
+[
+  {
+    "id": "STATE-001",
+    "character_ref": "C001",
+    "name": "Tần Thần Vũ",
+    "chapter": "CH0003",
+    "location_ref": "LOC-025",
+    "realm": "Phàm nhân",
+    "knowledge": [
+      "Đã thấy vết sẹo và hai thẻ khác góc",
+      "Biết tuổi chênh do cách tính",
+      "Đã thấy bãi thuốc không phù hợp",
+      "Nghe tin Lương rời trọ và vợ từ chối xác"
+    ],
+    "assets": [
+      "ITEM-001",
+      "ITEM-003",
+      "METHOD-001"
+    ],
+    "cash": "2 lượng bạc; 208 văn - giá giấy chưa biết (214+12-5-23+10); 10 văn Bùi đòi chưa thanh toán",
+    "status": "DRAFT",
+    "source": "CH1–3"
+  },
+  {
+    "id": "STATE-002",
+    "character_ref": "C002",
+    "name": "Mạc Hoài Sơn",
+    "chapter": "CH0003",
+    "location_ref": "LOC-011",
+    "realm": "Chưa công bố trong bản thảo",
+    "knowledge": [
+      "Biết thiếu chai tay theo lời mình",
+      "Đã có thông tin triệu chứng trước",
+      "Giữ thẻ nguyên góc"
+    ],
+    "assets": [
+      "ITEM-005"
+    ],
+    "status": "DRAFT",
+    "source": "CH1–3"
+  },
+  {
+    "id": "STATE-003",
+    "character_ref": "C003",
+    "name": "Tô Thanh Ly",
+    "chapter": "CH0003",
+    "location_ref": "LOC-013",
+    "realm": "Chưa xác định",
+    "knowledge": [
+      "Biết mẫu rễ bất thường",
+      "Biết bãi thuốc có đất khác",
+      "Biết Chu gia muốn gặp"
+    ],
+    "assets": [
+      "HERB-002"
+    ],
+    "status": "DRAFT",
+    "source": "CH1–3"
+  },
+  {
+    "id": "STATE-004",
+    "character_ref": "C005",
+    "name": "Bùi Tử Hành",
+    "chapter": "CH0003",
+    "location_ref": "LOC-010",
+    "realm": "Phàm nhân",
+    "knowledge": [
+      "Biết xe mất hai bao muối",
+      "Nghe tin vợ Lương không nhận xác",
+      "Không được C001 nói danh tính người bệnh"
+    ],
+    "assets": [],
+    "status": "DRAFT",
+    "source": "CH1–3"
+  },
+  {
+    "id": "STATE-005",
+    "character_ref": "C010",
+    "name": "Lương Đại Hải (người bệnh)",
+    "chapter": "CH0003",
+    "location_ref": "",
+    "realm": "Chưa xác định",
+    "knowledge": [
+      "Nhớ mộng kéo gầu",
+      "Tự nhận chưa biết nguồn sẹo"
+    ],
+    "assets": [
+      "ITEM-004"
+    ],
+    "status": "DRAFT",
+    "source": "CH1–3; vị trí hiện tại chưa xác minh"
+  }
+]

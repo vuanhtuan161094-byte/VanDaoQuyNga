@@ -1,0 +1,72 @@
+[
+  {
+    "id": "ANOM-002",
+    "status": "PROPOSED",
+    "source": "N4.1–N4.10",
+    "name": "Hồi Thanh Linh",
+    "type": "Quái linh",
+    "trigger": "Vật dẫn địa điểm và tiếng gọi lưu dấu",
+    "effect": "Lặp âm thanh",
+    "limit": "Không chứng minh người nói sống"
+  },
+  {
+    "id": "ANOM-003",
+    "status": "PROPOSED",
+    "source": "N4.1–N4.10",
+    "name": "Vong Lộ Ảnh",
+    "type": "Dị tượng",
+    "trigger": "Điểm giao thoa và dấu đường cũ",
+    "effect": "Hiện đường thuộc lịch sử khác",
+    "limit": "Đường có biên, chưa chắc đi được"
+  },
+  {
+    "id": "ANOM-007",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Bóng Trễ",
+    "type": "Dị tượng",
+    "trigger": "Ánh sáng đi qua một miền quy luật không ổn định",
+    "effect": "Bóng chuyển động chậm hơn vật",
+    "limit": "Không tiên đoán tương lai"
+  },
+  {
+    "id": "ANOM-008",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Vô Âm Địa",
+    "type": "Vùng cấm",
+    "trigger": "Âm thanh đi qua ranh giới",
+    "effect": "Giảm khả năng truyền âm",
+    "limit": "Không xóa ký ức hoặc mọi dao động"
+  },
+  {
+    "id": "ANOM-009",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Tàng Ảnh Thạch",
+    "type": "Dị vật",
+    "trigger": "Ánh sáng chiếu đúng mặt đã lưu dấu",
+    "effect": "Lặp hình ảnh cũ thiếu âm thanh",
+    "limit": "Không chứng minh lịch sử duy nhất"
+  },
+  {
+    "id": "ANOM-010",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Mộng Lạc Linh",
+    "type": "Quái linh",
+    "trigger": "Người ngủ tiếp xúc vùng mộng tương thích",
+    "effect": "Một phần mộng lặp sang người khác",
+    "limit": "Không tùy ý nhập mọi mộng"
+  },
+  {
+    "id": "ANOM-011",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Danh Vết",
+    "type": "Dị tượng",
+    "trigger": "Hai dấu nhận diện có liên kết thực",
+    "effect": "Một dấu đổi làm dấu kia nhiễu",
+    "limit": "Không làm người mang tên chết tự động"
+  }
+]

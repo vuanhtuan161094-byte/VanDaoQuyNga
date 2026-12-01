@@ -1,0 +1,7 @@
+﻿asset_id,name,owner,holder,quantity,condition,source,chapter,change
+CASH-C001-SILVER,Bạc vụn,C001,C001,2 lượng,Đếm cuối CH1; không giao dịch bạc cá nhân sau đó,CH1–3,CH0003,DRAFT
+CASH-C001-COPPER,Tiền đồng,C001,C001,208 văn - giá giấy chưa rõ,214+12-5-23+10; không tính khoản đòi 10 chưa trả,CH1–3,CH0003,DRAFT
+ITEM-001,Dao đào thuốc,Chưa xác định chuyển quyền,C001,1,"Thép tốt, bao da",Mạc giao,CH0003,DRAFT
+ITEM-004,Thẻ số 17 sứt góc,C010 theo lời khai,C010 lần cuối CH2,1,Góc sứt,CH2,CH0002,DRAFT
+ITEM-005,Thẻ nguyên góc,Chưa xác định,C002,1,Mặt sau chưa thấy,CH3,CH0003,DRAFT
+METHOD-001,Dưỡng Tức Yếu Lược,Chưa xác định chuyển quyền,C001,1 bản,"Giấy dầu, ghi chú của Mạc",CH3,CH0003,DRAFT

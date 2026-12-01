@@ -1,0 +1,4 @@
+﻿chapter_id,title,status,word_count,summary,revision,full_text,sha256
+CH0001,Đơn thuốc viết sẵn,DRAFT,3078,chapters/draft-summaries/CH0001-SUMMARY.md,"N3; chép toàn văn từ chat, chưa đối chiếu byte với export chat; DRAFT",chapters/drafts/CH0001.md,005842458b6aed3f43b6897603cfa84a98b0730bbe37d7005e96ca35a2b9c976
+CH0002,Giá của một lời nói thật,DRAFT,4477,chapters/draft-summaries/CH0002-SUMMARY.md,"N3; chép toàn văn từ chat, chưa đối chiếu byte với export chat; DRAFT",chapters/drafts/CH0002.md,f916fb43ca17acce112a6b381302ff26f3d306fe6a2651705c70af7ad4a58419
+CH0003,Người mua rễ cỏ,DRAFT,5528,chapters/draft-summaries/CH0003-SUMMARY.md,"N3; chép toàn văn từ chat, chưa đối chiếu byte với export chat; DRAFT",chapters/drafts/CH0003.md,b300f3b2e4a555aa8d32d3cbf96a40287ea7da0af5b7b87b791023706fa7c70e

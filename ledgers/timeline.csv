@@ -1,0 +1,16 @@
+﻿event_id,chapter,time,place,participants,cause,outcome,status
+EVENT-001,CH0001,08-09,LOC-011,"C001,C002,C011,C013",,"Thi thể giao để khám độc, theo hồi tưởng",DRAFT
+EVENT-002,CH0002,08-10 chiều,LOC-016,C013,,Phong cầu theo tin Bùi,REPORTED
+EVENT-003,CH0001,08-12 sáng,LOC-011,"C001,C002,C015",,Mạc giữ bạch tu căn; Lý trả 98 văn,DRAFT
+EVENT-004,CH0001,08-12 trưa,LOC-011,"C001,C002,C010",,"Lương khám, đơn viết sẵn, Mạc cho tiền trọ",DRAFT
+EVENT-005,CH0001,08-12 tối,LOC-025,C001,,"Đọc sổ, thấy trang cắt, đếm 2 lượng + 214 văn",DRAFT
+EVENT-006,CH0002,08-13 sáng,LOC-012,"C001,C005,C012,C003",,Mặc cả và tìm tin; Phùng bán cho Tô,DRAFT
+EVENT-007,CH0002,08-13 chiều,LOC-011,"C001,C002,C005",,Trả bạc mua thuốc; nhận tin và đơn mới,DRAFT
+EVENT-008,CH0002,08-13 cuối giờ Thân,LOC-026,"C001,C010,C014",,"Thấy thẻ số 17, người áo đen tới",DRAFT
+EVENT-009,CH0003,08-13 tối,LOC-011,"C001,C002",,Mạc hỏi sổ; giao sách dưỡng tức,DRAFT
+EVENT-010,CH0003,08-14 sáng,LOC-011,"C001,C002,C003",,"Ba mẫu rễ, hẹn đi tìm nguồn",DRAFT
+EVENT-011,CH0003,08-14 trưa–chiều,LOC-021,"C001,C003,C012",,"Bãi thuốc thường, Phùng từ chối chỉ nguồn",DRAFT
+EVENT-012,CH0003,08-14 chiều,LOC-011,"C001,C002",,"Thấy thẻ nguyên góc, nghe tin Lương rời trọ",DRAFT
+EVENT-013,CH0003,08-14 tối,LOC-013,"C003,C021",,Mẹ Tô đưa tin khách Chu gia,DRAFT
+EVENT-014,CH0003,08-14 đêm,LOC-025,"C001,C005",,"Tin xe trả, mất muối, vợ Lương từ chối xác",DRAFT
+EVENT-015,CH0004+,08-16 dự kiến,LOC-022,"C001,C003,C012",,Hẹn Phùng cung cấp rễ,PLANNED

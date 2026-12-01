@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.env
+author-only/
+archive/
+world-database/W20-secrets.json

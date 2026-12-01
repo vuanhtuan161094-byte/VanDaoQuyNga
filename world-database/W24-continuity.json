@@ -1,0 +1,154 @@
+[
+  {
+    "id": "CHECK-001",
+    "status": "BASELINE",
+    "source": "N4",
+    "name": "Mã định danh",
+    "condition": "Tất cả ID duy nhất",
+    "method": "validator"
+  },
+  {
+    "id": "CHECK-002",
+    "status": "BASELINE",
+    "source": "N4",
+    "name": "Tham chiếu",
+    "condition": "Mọi trường *_ref phải có đích hoặc rỗng",
+    "method": "validator"
+  },
+  {
+    "id": "CHECK-003",
+    "status": "BASELINE",
+    "source": "N4",
+    "name": "Nguồn",
+    "condition": "Mỗi hồ sơ có nguồn và trạng thái",
+    "method": "validator"
+  },
+  {
+    "id": "CHECK-004",
+    "status": "BASELINE",
+    "source": "N4",
+    "name": "Quyết định",
+    "condition": "113 dòng, 111 còn hiệu lực",
+    "method": "validator"
+  },
+  {
+    "id": "CHECK-005",
+    "status": "BASELINE",
+    "source": "N4",
+    "name": "Cảnh giới",
+    "condition": "25 mục, rank 1–25",
+    "method": "validator"
+  },
+  {
+    "id": "CHECK-006",
+    "status": "BASELINE",
+    "source": "N4",
+    "name": "Đại đạo",
+    "condition": "108 mục, 12 nhóm mỗi 9",
+    "method": "validator"
+  },
+  {
+    "id": "CHECK-007",
+    "status": "BASELINE",
+    "source": "N4",
+    "name": "Chính sử",
+    "condition": "Không gán canon cho chương chưa duyệt",
+    "method": "validator"
+  },
+  {
+    "id": "CHECK-008",
+    "status": "BASELINE",
+    "source": "N4",
+    "name": "Tiền mặt",
+    "condition": "Không đưa số 208 thành chắc chắn khi giá giấy chưa rõ",
+    "method": "validator + review"
+  },
+  {
+    "id": "CHECK-009",
+    "status": "BASELINE",
+    "source": "N4",
+    "name": "Tri thức",
+    "condition": "Nguồn và độ tin cậy cho từng người",
+    "method": "editor"
+  },
+  {
+    "id": "CHECK-010",
+    "status": "BASELINE",
+    "source": "N4",
+    "name": "Phục bút",
+    "condition": "Phân biệt sự kiện, lời kể, giả thuyết, chân tướng",
+    "method": "editor"
+  },
+  {
+    "id": "CHECK-011",
+    "status": "BASELINE",
+    "source": "N4",
+    "name": "Pháp bảo",
+    "condition": "Chủ, người giữ và điều kiện không nhập nhằng",
+    "method": "editor"
+  },
+  {
+    "id": "CHECK-013",
+    "status": "BASELINE",
+    "source": "N4",
+    "name": "Mâu thuẫn",
+    "condition": "Ghi lỗi thay vì sửa ngầm",
+    "method": "editor"
+  },
+  {
+    "id": "CHECK-014",
+    "status": "BASELINE",
+    "source": "N4",
+    "name": "Bản thảo",
+    "condition": "Tách bản gốc, tóm tắt, revision",
+    "method": "editor"
+  },
+  {
+    "id": "CHECK-015",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Cơ duyên",
+    "condition": "Cơ duyên có đủ điều kiện, giá, giới hạn và khắc chế",
+    "method": "validator + editor"
+  },
+  {
+    "id": "CHECK-016",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Thọ nguyên",
+    "condition": "Tuổi chủ quan theo miền thời gian, không dùng tuổi lịch thay thế",
+    "method": "editor"
+  },
+  {
+    "id": "CHECK-017",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Khoản tiền chưa biết",
+    "condition": "Giữ biểu thức nếu thiếu giá hoặc số lượng",
+    "method": "editor"
+  },
+  {
+    "id": "CHECK-018",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Phân quyền công khai",
+    "condition": "Không đưa bí mật chưa tiết lộ lên kho public",
+    "method": "export + review"
+  },
+  {
+    "id": "CHECK-019",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Sự kiện độc lập",
+    "condition": "Mỗi phe có mục tiêu, dữ kiện và phản ứng riêng",
+    "method": "editor"
+  },
+  {
+    "id": "CHECK-020",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Dữ kiện mới",
+    "condition": "Mỗi đối tượng quan trọng có nguồn, ID và trạng thái",
+    "method": "validator"
+  }
+]

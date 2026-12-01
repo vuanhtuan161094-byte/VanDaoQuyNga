@@ -1,0 +1,222 @@
+[
+  {
+    "id": "BEAST-001",
+    "status": "PROPOSED",
+    "source": "N4.1–N4.10",
+    "name": "Thanh Vĩ Dược Thử",
+    "type": "Linh thú",
+    "habitat": "Bìa linh điền",
+    "diet": "Rễ linh dược",
+    "behavior": "Đào hang, tìm thuốc",
+    "limit": "Bẫy và thay đổi sinh cảnh; không mặc định thuần phục"
+  },
+  {
+    "id": "BEAST-002",
+    "status": "PROPOSED",
+    "source": "N4.1–N4.10",
+    "name": "Huyền Giáp Sơn Trư",
+    "type": "Yêu thú",
+    "habitat": "Rừng khoáng",
+    "diet": "Rễ, quả",
+    "behavior": "Bảo vệ lãnh địa, da cứng",
+    "limit": "Tránh lãnh địa, không coi cấp là tuyệt đối"
+  },
+  {
+    "id": "BEAST-003",
+    "status": "PROPOSED",
+    "source": "N4.1–N4.10",
+    "name": "Lừa kéo xe",
+    "type": "Phàm thú",
+    "habitat": "Đường trấn",
+    "diet": "Cỏ",
+    "behavior": "Vận chuyển",
+    "limit": "Mệt, đường lầy; CH2–3"
+  },
+  {
+    "id": "BEAST-004",
+    "status": "PROPOSED",
+    "source": "N4.1–N4.10",
+    "name": "Thanh Hà lý",
+    "type": "Phàm thú",
+    "habitat": "Sông",
+    "diet": "Thủy sinh",
+    "behavior": "Nguồn thức ăn",
+    "limit": "Mùa nước, khai thác"
+  },
+  {
+    "id": "BEAST-005",
+    "status": "PROPOSED",
+    "source": "N4.1–N4.10",
+    "name": "Hôi Vũ Tước",
+    "type": "Linh thú",
+    "habitat": "Rìa rừng",
+    "diet": "Hạt",
+    "behavior": "Phát hiện khí lạ",
+    "limit": "Dễ nhiễu tín hiệu"
+  },
+  {
+    "id": "BEAST-006",
+    "status": "PROPOSED",
+    "source": "N4.1–N4.10",
+    "name": "Thực Mộc Trùng",
+    "type": "Trùng linh",
+    "habitat": "Gỗ mục",
+    "diet": "Linh mộc",
+    "behavior": "Phân hủy vật chất",
+    "limit": "Không ăn mọi pháp bảo"
+  },
+  {
+    "id": "BEAST-007",
+    "status": "PROPOSED",
+    "source": "N4.1–N4.10",
+    "name": "Hàn Vĩ Hồ",
+    "type": "Yêu thú",
+    "habitat": "Bắc Hoang",
+    "diet": "Thú nhỏ",
+    "behavior": "Ẩn dấu trong lạnh",
+    "limit": "Bất lợi ở nóng"
+  },
+  {
+    "id": "BEAST-008",
+    "status": "PROPOSED",
+    "source": "N4.1–N4.10",
+    "name": "Xích Lân Ngư",
+    "type": "Linh thú",
+    "habitat": "Suối địa nhiệt",
+    "diet": "Tảo",
+    "behavior": "Tích hỏa tính",
+    "limit": "Khó tồn tại nước lạnh"
+  },
+  {
+    "id": "BEAST-009",
+    "status": "PROPOSED",
+    "source": "N4.1–N4.10",
+    "name": "Mộng Điệp",
+    "type": "Dị thú",
+    "habitat": "Rìa vùng mộng",
+    "diet": "Niệm lực",
+    "behavior": "Gây mộng cục bộ",
+    "limit": "Cần môi trường phù hợp"
+  },
+  {
+    "id": "BEAST-010",
+    "status": "PROPOSED",
+    "source": "N4.1–N4.10",
+    "name": "Thạch Văn Quy",
+    "type": "Linh thú",
+    "habitat": "Sông đá",
+    "diet": "Thủy sinh",
+    "behavior": "Cảm ứng biến động địa mạch",
+    "limit": "Chậm, dễ bị di dời"
+  },
+  {
+    "id": "BEAST-011",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Bích Vĩ Thủy Xà",
+    "type": "Linh thú",
+    "habitat": "Suối linh",
+    "diet": "Cá nhỏ",
+    "behavior": "Bảo vệ nơi đẻ",
+    "limit": "Yếu ngoài nước lâu"
+  },
+  {
+    "id": "BEAST-012",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Thiết Bì Dược Hươu",
+    "type": "Yêu thú",
+    "habitat": "Đồi linh thực",
+    "diet": "Lá và quả",
+    "behavior": "Di chuyển theo mùa",
+    "limit": "Không tấn công mặc định"
+  },
+  {
+    "id": "BEAST-013",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Hàn Tằm",
+    "type": "Linh trùng",
+    "habitat": "Hang lạnh",
+    "diet": "Rêu hàn tính",
+    "behavior": "Tạo tơ khi đủ dinh dưỡng",
+    "limit": "Không sinh tơ vô hạn"
+  },
+  {
+    "id": "BEAST-014",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Thanh Mộc Phong",
+    "type": "Linh trùng",
+    "habitat": "Rừng hoa",
+    "diet": "Mật và phấn",
+    "behavior": "Bảo vệ tổ",
+    "limit": "Mất phương hướng khi mùi bị nhiễu"
+  },
+  {
+    "id": "BEAST-015",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Lôi Vũ Ưng",
+    "type": "Yêu thú",
+    "habitat": "Vùng núi dông",
+    "diet": "Thú nhỏ",
+    "behavior": "Săn từ trên cao",
+    "limit": "Cần hồi sức sau phóng lôi"
+  },
+  {
+    "id": "BEAST-016",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Thủy Kính Ngư",
+    "type": "Linh thú",
+    "habitat": "Nước trong",
+    "diet": "Sinh vật phù du",
+    "behavior": "Lẩn tránh bóng lớn",
+    "limit": "Môi trường đục làm yếu thiên phú"
+  },
+  {
+    "id": "BEAST-017",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Tàng Hương Miêu",
+    "type": "Linh thú",
+    "habitat": "Rừng rậm",
+    "diet": "Côn trùng và chuột",
+    "behavior": "Che mùi khi săn",
+    "limit": "Không che tiếng động"
+  },
+  {
+    "id": "BEAST-018",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Huyết Văn Bạng",
+    "type": "Dị thú",
+    "habitat": "Bùn giàu sinh cơ",
+    "diet": "Sinh vật nhỏ",
+    "behavior": "Tích huyết lực trong vỏ",
+    "limit": "Không thích nghi mọi loại huyết"
+  },
+  {
+    "id": "BEAST-019",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Địa Mạch Quy",
+    "type": "Yêu thú",
+    "habitat": "Vùng đá có địa khí",
+    "diet": "Thực vật và khoáng mềm",
+    "behavior": "Ngủ dài theo địa mạch",
+    "limit": "Chậm ngoài nơi quen"
+  },
+  {
+    "id": "BEAST-020",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Hồi Âm Điểu",
+    "type": "Linh thú",
+    "habitat": "Vách núi",
+    "diet": "Hạt và côn trùng",
+    "behavior": "Mô phỏng tiếng gọi",
+    "limit": "Không hiểu nghĩa mọi âm thanh"
+  }
+]

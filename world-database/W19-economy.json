@@ -1,0 +1,282 @@
+[
+  {
+    "id": "ECO-001",
+    "status": "DRAFT",
+    "source": "CH1–3; N4 ghi chú",
+    "name": "Tiền công C001",
+    "amount": "300",
+    "unit": "văn/tháng",
+    "context": "Bao ăn ở",
+    "chapter": "CH1"
+  },
+  {
+    "id": "ECO-002",
+    "status": "DRAFT",
+    "source": "CH1–3; N4 ghi chú",
+    "name": "Tài sản cuối CH1: bạc",
+    "amount": "2",
+    "unit": "lượng",
+    "context": "Bạc vụn",
+    "chapter": "CH1"
+  },
+  {
+    "id": "ECO-003",
+    "status": "DRAFT",
+    "source": "CH1–3; N4 ghi chú",
+    "name": "Tài sản cuối CH1: đồng",
+    "amount": "214",
+    "unit": "văn",
+    "context": "Đếm trong hòm",
+    "chapter": "CH1"
+  },
+  {
+    "id": "ECO-004",
+    "status": "DRAFT",
+    "source": "CH1–3; N4 ghi chú",
+    "name": "Bạch tu căn giá thường",
+    "amount": "vài chục",
+    "unit": "văn/cân",
+    "context": "Giá lời kể trước biến cố",
+    "chapter": "CH2"
+  },
+  {
+    "id": "ECO-005",
+    "status": "DRAFT",
+    "source": "CH1–3; N4 ghi chú",
+    "name": "Bạch tu căn giá thu mua",
+    "amount": "100",
+    "unit": "văn/cân",
+    "context": "Giá được Bùi kể hôm qua",
+    "chapter": "CH2"
+  },
+  {
+    "id": "ECO-006",
+    "status": "DRAFT",
+    "source": "CH1–3; N4 ghi chú",
+    "name": "Bạch tu căn vụn",
+    "amount": "160",
+    "unit": "văn",
+    "context": "Nửa cân, giá chào cửa hàng; chưa mua",
+    "chapter": "CH2"
+  },
+  {
+    "id": "ECO-007",
+    "status": "DRAFT",
+    "source": "CH1–3; N4 ghi chú",
+    "name": "Bạch tu căn giá đề nghị",
+    "amount": "180",
+    "unit": "văn/cân",
+    "context": "Phùng từ chối; không phải giá giao dịch",
+    "chapter": "CH2"
+  },
+  {
+    "id": "ECO-008",
+    "status": "DRAFT",
+    "source": "CH1–3; N4 ghi chú",
+    "name": "Ngân sách Mạc mua bạch tu căn",
+    "amount": "6",
+    "unit": "tiền bạc",
+    "context": "3 cân tối đa 2 tiền/cân; hoàn trả đủ",
+    "chapter": "CH2"
+  },
+  {
+    "id": "ECO-009",
+    "status": "DRAFT",
+    "source": "CH1–3; N4 ghi chú",
+    "name": "Hoàng tinh ẩm hong lại",
+    "amount": "12",
+    "unit": "văn",
+    "context": "Bùi mua, C001 nhận",
+    "chapter": "CH2"
+  },
+  {
+    "id": "ECO-010",
+    "status": "DRAFT",
+    "source": "CH1–3; N4 ghi chú",
+    "name": "Tin từ Bùi",
+    "amount": "5",
+    "unit": "văn",
+    "context": "C001 trả",
+    "chapter": "CH2"
+  },
+  {
+    "id": "ECO-011",
+    "status": "DRAFT",
+    "source": "CH1–3; N4 ghi chú",
+    "name": "Hoàng tinh mua Phùng",
+    "amount": "23",
+    "unit": "văn",
+    "context": "C001 chi tiền túi",
+    "chapter": "CH2"
+  },
+  {
+    "id": "ECO-012",
+    "status": "DRAFT",
+    "source": "CH1–3; N4 ghi chú",
+    "name": "Hỏi đường Phùng",
+    "amount": "0",
+    "unit": "văn",
+    "context": "2 văn đặt xuống rồi thu lại",
+    "chapter": "CH2"
+  },
+  {
+    "id": "ECO-013",
+    "status": "DRAFT",
+    "source": "CH1–3; N4 ghi chú",
+    "name": "Giấy vẽ thẻ",
+    "amount": "UNKNOWN",
+    "unit": "văn",
+    "context": "Đã mua; giá chưa nêu",
+    "chapter": "CH2"
+  },
+  {
+    "id": "ECO-014",
+    "status": "DRAFT",
+    "source": "CH1–3; N4 ghi chú",
+    "name": "Công hái thuốc với Tô",
+    "amount": "10",
+    "unit": "văn",
+    "context": "Nhận cuối chuyến CH3",
+    "chapter": "CH3"
+  },
+  {
+    "id": "ECO-015",
+    "status": "DRAFT",
+    "source": "CH1–3; N4 ghi chú",
+    "name": "Tiền dẫn đường Phùng",
+    "amount": "2",
+    "unit": "tiền bạc",
+    "context": "Tô thanh toán; không phải C001",
+    "chapter": "CH3"
+  },
+  {
+    "id": "ECO-016",
+    "status": "DRAFT",
+    "source": "CH1–3; N4 ghi chú",
+    "name": "Tiền thưởng tìm đúng nguồn",
+    "amount": "3",
+    "unit": "tiền bạc",
+    "context": "Chỉ đề nghị; không trả",
+    "chapter": "CH3"
+  },
+  {
+    "id": "ECO-017",
+    "status": "DRAFT",
+    "source": "CH1–3; N4 ghi chú",
+    "name": "Tin Bùi lần hai",
+    "amount": "10",
+    "unit": "văn",
+    "context": "Bùi yêu cầu, C001 hẹn mai; chưa chi",
+    "chapter": "CH3"
+  },
+  {
+    "id": "ECO-018",
+    "status": "DRAFT",
+    "source": "CH1–3; N4 ghi chú",
+    "name": "Nợ quản sự Lý trước trả",
+    "amount": "220",
+    "unit": "văn",
+    "context": "Gồm 140 mới + 80 cũ",
+    "chapter": "CH1"
+  },
+  {
+    "id": "ECO-019",
+    "status": "DRAFT",
+    "source": "CH1–3; N4 ghi chú",
+    "name": "Lý gia trả thực",
+    "amount": "98",
+    "unit": "văn",
+    "context": "Khoản thu dược đường, không thuộc C001",
+    "chapter": "CH1"
+  },
+  {
+    "id": "ECO-020",
+    "status": "DRAFT",
+    "source": "CH1–3; N4 ghi chú",
+    "name": "Lý gia còn nợ",
+    "amount": "122",
+    "unit": "văn",
+    "context": "220-98",
+    "chapter": "CH1"
+  },
+  {
+    "id": "ECO-021",
+    "status": "DRAFT",
+    "source": "CH1–3; N4 ghi chú",
+    "name": "Lương tiền thuốc",
+    "amount": "0",
+    "unit": "văn",
+    "context": "Mạc miễn 30 văn, còn cấp tiền trọ chưa rõ",
+    "chapter": "CH1"
+  },
+  {
+    "id": "ECO-022",
+    "status": "DRAFT",
+    "source": "CH1–3; N4 ghi chú",
+    "name": "Vò rượu tửu lâu",
+    "amount": "5",
+    "unit": "lượng bạc",
+    "context": "Giá ký ức C001",
+    "chapter": "CH1"
+  },
+  {
+    "id": "ECO-023",
+    "status": "DRAFT",
+    "source": "CH1–3; N4 ghi chú",
+    "name": "Quy đổi bạc",
+    "amount": "UNKNOWN",
+    "unit": "văn/lượng",
+    "context": "Chưa khóa; không quy đổi tự ý",
+    "chapter": "N4"
+  },
+  {
+    "id": "ECO-024",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Giá theo chất lượng dược liệu",
+    "amount": "UNKNOWN",
+    "unit": "văn/cân",
+    "context": "Tách báo giá khỏi giao dịch, phân giống, độ tươi, nguồn và khối lượng",
+    "chapter": "N/A"
+  },
+  {
+    "id": "ECO-025",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Chi phí bảo quản",
+    "amount": "UNKNOWN",
+    "unit": "văn/chuyến",
+    "context": "Ghi hộp, hao hụt, nhân lực và thời gian",
+    "chapter": "N/A"
+  },
+  {
+    "id": "ECO-026",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Cước đường vòng",
+    "amount": "UNKNOWN",
+    "unit": "văn/chuyến",
+    "context": "Phụ thuộc mùa, đường và rủi ro phong tỏa",
+    "chapter": "N/A"
+  },
+  {
+    "id": "ECO-027",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Linh thạch quy đổi bạc",
+    "amount": "UNKNOWN",
+    "unit": "bạc/linh thạch",
+    "context": "Không tỷ giá chung; từng địa phương cần chứng cứ",
+    "chapter": "N/A"
+  },
+  {
+    "id": "ECO-028",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Giá pháp khí",
+    "amount": "UNKNOWN",
+    "unit": "đơn vị địa phương",
+    "context": "Ghi phẩm cấp, độ bền, quyền nhận chủ và giao dịch thật",
+    "chapter": "N/A"
+  }
+]

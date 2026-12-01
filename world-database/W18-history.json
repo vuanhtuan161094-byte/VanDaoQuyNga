@@ -1,0 +1,106 @@
+[
+  {
+    "id": "ERA-001",
+    "status": "BASELINE",
+    "source": "N2.3/8; CH1–3",
+    "name": "Vô Danh Kỷ",
+    "event": "Chưa có ghi chép đáng tin",
+    "limit": "Không khẳng định khởi đầu chung"
+  },
+  {
+    "id": "ERA-002",
+    "status": "BASELINE",
+    "source": "N2.3/8; CH1–3",
+    "name": "Hỗn Mang Kỷ",
+    "event": "Luật nguyên thủy hình thành và va chạm",
+    "limit": "Không đồng bộ các giới"
+  },
+  {
+    "id": "ERA-003",
+    "status": "BASELINE",
+    "source": "N2.3/8; CH1–3",
+    "name": "Cổ Thần Kỷ",
+    "event": "Sinh mệnh cổ thống trị một số vùng",
+    "limit": "Không mặc định mọi giới"
+  },
+  {
+    "id": "ERA-004",
+    "status": "BASELINE",
+    "source": "N2.3/8; CH1–3",
+    "name": "Vạn Tộc Kỷ",
+    "event": "Văn minh và chủng tộc phát triển",
+    "limit": "Các chủng có lịch riêng"
+  },
+  {
+    "id": "ERA-005",
+    "status": "BASELINE",
+    "source": "N2.3/8; CH1–3",
+    "name": "Chư Đạo Kỷ",
+    "event": "Đạo thống được khai sáng và tranh phong",
+    "limit": "Nhiều lịch sử khác biệt"
+  },
+  {
+    "id": "ERA-006",
+    "status": "BASELINE",
+    "source": "N2.3/8; CH1–3",
+    "name": "Đại Kiếp Kỷ",
+    "event": "Một số thực tại sụp đổ",
+    "limit": "Chưa xác định một đại kiếp chung"
+  },
+  {
+    "id": "ERA-007",
+    "status": "BASELINE",
+    "source": "N2.3/8; CH1–3",
+    "name": "Tân Thiên Kỷ",
+    "event": "Tái thiết trật tự tại một số giới",
+    "limit": "Không chốt lịch tuyệt đối"
+  },
+  {
+    "id": "ERA-008",
+    "status": "BASELINE",
+    "source": "N2.3/8; CH1–3",
+    "name": "Vị Lai Kỷ",
+    "event": "Chưa hình thành",
+    "limit": "Không dùng tiên tri chắc chắn"
+  },
+  {
+    "id": "ERA-011",
+    "status": "BASELINE",
+    "source": "N2.3/8; CH1–3",
+    "name": "Cha C001 qua đời",
+    "event": "C001 15 tuổi",
+    "limit": "Mốc tương đối CH2, không tự thêm nguyên nhân"
+  },
+  {
+    "id": "ERA-012",
+    "status": "BASELINE",
+    "source": "N2.3/8; CH1–3",
+    "name": "C001 vào Hồi Xuân Đường",
+    "event": "Bốn năm trước CH1",
+    "limit": "Do cha Bùi giới thiệu"
+  },
+  {
+    "id": "ERA-013",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Khai thương lộ Đông Châu",
+    "event": "Đề xuất tuyến giao thương hình thành qua nhiều hiệp ước địa phương",
+    "limit": "Chưa định năm hoặc người sáng lập"
+  },
+  {
+    "id": "ERA-014",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Thời kỳ lập nghiệp hội",
+    "event": "Đề xuất thợ, dược sư và thương nhân hình thành quy ước nghề",
+    "limit": "Không đồng nhất lịch sử toàn giới"
+  },
+  {
+    "id": "ERA-015",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Chu kỳ sửa cầu",
+    "event": "Đề xuất quan phủ duy trì cầu và trạm vận tải theo mùa",
+    "limit": "Không gán là nguyên nhân biến cố hiện tại"
+  }
+]

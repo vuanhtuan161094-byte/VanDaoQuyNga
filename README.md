@@ -1,18 +1,14 @@
 # Vạn Đạo Quy Ngã
 
-Tiểu thuyết nguyên tác tiếng Việt — tu tiên, hắc ám, quỷ dị, quyền mưu.
+Tiểu thuyết nguyên tác tiếng Việt — hắc ám tu tiên, quyền mưu, quỷ dị. N4.11: bộ dữ liệu công khai được tách khỏi hồ sơ tác giả riêng.
 
-## Trạng thái
-- N1: Xianxia Novel Master V1.0 đã xây dựng.
-- N2: 113 quyết định thiết kế đã duyệt; Novel Bible V1.0.
-- N3: ba chương thử nghiệm đã viết, chưa khóa chính sử.
-- N4: gói Foundation local gồm 501 hồ sơ/24 nhóm; chưa đồng bộ toàn bộ lên GitHub.
-- Chưa viết chương 4.
+- `world-database/`: danh mục có ID, nguồn, trạng thái; xem `PUBLIC_STATUS.json`.
+- `bible/`: quy luật nền và vận hành.
+- `chapters/drafts/`: toàn văn ba chương N3 chép lại từ chat (DRAFT, chưa đối chiếu byte với bản export chat), chưa khóa canon.
+- `ledgers/`: dữ liệu hiện hành đã được lọc.
+- `skill/`: Xianxia Novel Master V1.0.
+- `tools/`: kiểm tra tham chiếu, trạng thái, hash bản thảo và giới hạn công khai.
 
-## Quy trình tiếp theo
-1. Đồng bộ dữ liệu N4 và lưu nguyên văn ba chương thử nghiệm.
-2. Hoàn thiện quy luật và dữ liệu Thanh Huyền Giới, ưu tiên Thanh Hà Trấn và quyển I.
-3. Đối chiếu thời gian, tài sản, tri thức nhân vật, manh mối và giới hạn sức mạnh.
-4. Duyệt ba chương và cập nhật chính sử trước khi tiếp tục sáng tác.
+Bản đầy đủ của tác giả lưu riêng, không commit vào kho này. Không đưa bí mật, chân tướng, kết thúc, hồi đáp hoặc đề cương tương lai lên kho public. Không tự duyệt các hồ sơ PROPOSED. Không viết CH4 trong N4.11. Các mục tiêu số lượng dài hạn còn mở; không tạo hàng nghìn hồ sơ rỗng để đạt chỉ tiêu.
 
-Repository công khai. Hồ sơ chân tướng, phục bút chưa giải và kết thúc chưa được đưa lên trong commit khởi tạo này.
+Kiểm tra: `python tools/canon_validator.py` và `python -m unittest discover -s tools -p 'test*.py'`. Không coi PASS cấu trúc là nghiệm thu toàn bộ logic truyện.

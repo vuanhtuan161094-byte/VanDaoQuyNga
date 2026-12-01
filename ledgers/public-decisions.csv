@@ -1,0 +1,74 @@
+﻿id,round,choice,meaning,status
+001,1,D,"Kết hợp hành trình cá nhân, đạo thống, bí mật thiên địa",APPROVED
+002,1,D,"Tu tiên hắc ám, sinh tồn và mưu lược",APPROVED
+003,1,D,"Đa vũ trụ, nhiều kỷ nguyên",APPROVED
+004,1,C,"Nghiêm túc, bi thương, nhiệt huyết, hài tự nhiên",APPROVED
+006,2,C,Dược đồng,APPROVED
+007,2,F,Sáu nhóm nhược điểm kết hợp,APPROVED
+008,2,D,"Tà đạo hữu giới, ngoại tà nội nhân",APPROVED
+010,2,A,Tư chất cực kém,APPROVED
+011,2,E,"Tình cảm phức tạp, không ấn định số lượng",APPROVED
+012,2,F,Tự do và các mục tiêu kết hợp; tham vọng tối thượng là kiểm soát tất cả,APPROVED
+023,4,C,25 đại cảnh giới,APPROVED
+024,4,E,Tiểu cảnh giới riêng và cực cảnh,APPROVED
+025,4,C,12 phương diện thiên tư,APPROVED
+026,4,C,10 phẩm và Vô Định,APPROVED
+027,4,C,"Linh căn đa dạng, cải tạo được",APPROVED
+028,4,C,"Thể chất bẩm sinh, hậu thiên, nhân tạo, dị hóa",APPROVED
+029,4,C,Sáu điều kiện đột phá linh hoạt,APPROVED
+030,4,C,Đa dạng kiếp nạn,APPROVED
+031,4,C,"Đa hệ, dung hợp, sáng tạo",APPROVED
+032,4,C,Sáu nhóm hậu quả có thể khắc chế,APPROVED
+033,4,C,Vượt cấp có giới hạn nghiêm ngặt,APPROVED
+034,4,A,Hồ sơ phế phẩm đề xuất,APPROVED
+036,4,C,Cực hạn có thể tồn tại nhưng chưa xác minh,APPROVED
+037,5,C,108 đại đạo căn bản và vô số nhánh,APPROVED
+038,5,C,10 tầng lĩnh ngộ,APPROVED
+039,5,B,12 cấp công pháp tham chiếu,APPROVED
+040,5,C,"Có hoạt pháp, tiến hóa, ký sinh",APPROVED
+041,5,C,Mỗi đạo thống có hệ phân loại thuật pháp riêng,APPROVED
+042,5,B,"12 cấp pháp bảo, nhiều nguồn gốc",APPROVED
+043,5,C,"Khí linh độc lập, cộng sinh, ký sinh, phản chủ",APPROVED
+044,5,B,"Dược tính, độc tính, tương thích, dị hóa",APPROVED
+045,5,B,"Trận phù, cấm chế, khế ước, đạo văn, tế nghi",APPROVED
+046,5,C,"Song tu đa dạng, gắn dục vọng và đấu trí",APPROVED
+047,5,C,"Kinh tế gồm tri thức, nhân quả, lãnh thổ, đạo quyền",APPROVED
+049,5,C,Đạo Nhiễm xuyên suốt,APPROVED
+051,6,B,24 đại chủng tộc mở rộng,APPROVED
+052,6,C,"Tiến hóa, dung hợp, sáng tạo sinh mệnh",APPROVED
+053,6,C,Nền văn minh có hệ sức mạnh độc lập,APPROVED
+054,6,B,10 cấp thế lực tham chiếu,APPROVED
+055,6,B,20 loại hình tổ chức,APPROVED
+056,6,B,"Tông môn đa bộ phận, nhiều phe",APPROVED
+057,6,B,"Gia tộc huyết thống, kinh tế, chính trị, liên thế hệ",APPROVED
+058,6,B,Chính tà tương đối,APPROVED
+059,6,B,"Sức mạnh cùng luật, kinh tế, quan hệ",APPROVED
+060,6,C,Có nền văn minh phàm nhân chi phối tu sĩ,APPROVED
+061,6,C,Chiến tranh thông tin xuyên giới,APPROVED
+062,6,B,"Thanh Huyền Giới: ngũ vực, ngoại hải, địa uyên, ẩn giới",APPROVED
+063,6,B,12 thế lực trọng yếu và tổ chức địa phương,APPROVED
+064,6,B,"8 tổ chức nền tảng xuyên giới, giữ bí mật",APPROVED
+065,6,E,"Kết hợp đạo thống, gia tộc, tiên triều, tổ chức bí mật",APPROVED
+066,6,C,"Nhiều thân phận, hóa thân, quyền lực độc lập",APPROVED
+069,7,A,"19 tuổi, thanh tú, nho nhã, kín đáo",APPROVED
+070,7,A,Cha mẹ phàm nhân bình thường,APPROVED
+071,7,C,Tính cách biến đổi mạnh theo Đạo Nhiễm,APPROVED
+072,7,C,"Thú vui, dục vọng, quyền lực, sát phạt",APPROVED
+075,7,C,Nhiều nữ nhân độc lập,APPROVED
+076,7,C,"Tình cảm trưởng thành, hắc ám, phức tạp",APPROVED
+083,7,B,Thiên tài độc lập có thể vượt nam chính,APPROVED
+086,7,C,Số phận có hướng nhưng không khóa cứng,APPROVED
+100,9,A,Vạn Đạo Quy Ngã,APPROVED
+101,9,C,Cổ phong và tự sự hiện đại tiếng Việt,APPROVED
+102,9,C,Hắc ám rất cao có chiều sâu,APPROVED
+103,9,C,"Quỷ dị huyết nhục, tâm lý, nhận thức, quy luật",APPROVED
+104,9,C,"Bí mật nhiều tầng, nhiều nguyên nhân, thế lực",APPROVED
+105,9,C,"Manh mối nhỏ, đa nghĩa, nhiều lần hồi đáp",APPROVED
+106,9,C,"Đấu trí nhiều bên, thông tin bất đối xứng",APPROVED
+107,9,C,"Tình cảm trưởng thành, trụy lạc, tâm lý và quyền lực",APPROVED
+108,9,C,Đấu pháp chi tiết chọn lọc theo cảnh giới,APPROVED
+109,9,B,"70% nam chính, 30% khác tham chiếu",APPROVED
+110,9,B,2500–3500 từ linh hoạt,APPROVED
+111,9,C,"Nhịp linh hoạt, cao trào và đời sống",APPROVED
+112,9,E,"Kết hợp đoạn mẫu, cổ phong, hắc ám, tâm lý",APPROVED
+113,9,C,"Chương, canon, thời gian, phục bút, tri thức, trạng thái",APPROVED

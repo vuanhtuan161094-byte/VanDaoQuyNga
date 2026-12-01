@@ -1,0 +1,245 @@
+[
+  {
+    "id": "RULE-001",
+    "status": "APPROVED",
+    "source": "N2.1–N2.9; N4",
+    "name": "Nguồn gốc thiên địa",
+    "condition": "Nhiều nguồn, luật cục bộ",
+    "limit": "Không có đấng duy nhất mặc định",
+    "lock_level": "APPROVED"
+  },
+  {
+    "id": "RULE-002",
+    "status": "APPROVED",
+    "source": "N2.1–N2.9; N4",
+    "name": "Cảnh giới",
+    "condition": "25 cảnh giới tham chiếu nhân tộc",
+    "limit": "Không áp tất cả nền văn minh",
+    "lock_level": "APPROVED"
+  },
+  {
+    "id": "RULE-003",
+    "status": "APPROVED",
+    "source": "N2.1–N2.9; N4",
+    "name": "Cực cảnh",
+    "condition": "Căn cơ vượt giới hạn thông thường",
+    "limit": "Đổi bằng rủi ro đột phá",
+    "lock_level": "APPROVED"
+  },
+  {
+    "id": "RULE-004",
+    "status": "APPROVED",
+    "source": "N2.1–N2.9; N4",
+    "name": "Đột phá",
+    "condition": "Sáu điều kiện tùy cảnh giới",
+    "limit": "Không chỉ tích lũy năng lượng",
+    "lock_level": "APPROVED"
+  },
+  {
+    "id": "RULE-005",
+    "status": "APPROVED",
+    "source": "N2.1–N2.9; N4",
+    "name": "Vượt cấp",
+    "condition": "Một đại cảnh giới rất khó",
+    "limit": "Hai đại cảnh giới không đối đầu trực diện thông thường",
+    "lock_level": "APPROVED"
+  },
+  {
+    "id": "RULE-006",
+    "status": "APPROVED",
+    "source": "N2.1–N2.9; N4",
+    "name": "Đạo Nhiễm",
+    "condition": "Có khả năng biến đổi thân/tâm",
+    "limit": "Không bắt buộc mọi tu sĩ nhiễm",
+    "lock_level": "APPROVED"
+  },
+  {
+    "id": "RULE-008",
+    "status": "APPROVED",
+    "source": "N2.1–N2.9; N4",
+    "name": "Truyền thừa",
+    "condition": "Có thể sống hoặc ký sinh",
+    "limit": "Không mặc định mọi công pháp là bẫy",
+    "lock_level": "APPROVED"
+  },
+  {
+    "id": "RULE-009",
+    "status": "APPROVED",
+    "source": "N2.1–N2.9; N4",
+    "name": "Lịch sử",
+    "condition": "Thay đổi có dấu và chi phí",
+    "limit": "Không dùng vá mâu thuẫn",
+    "lock_level": "APPROVED"
+  },
+  {
+    "id": "RULE-010",
+    "status": "APPROVED",
+    "source": "N2.1–N2.9; N4",
+    "name": "Đạo quyền",
+    "condition": "Phạm vi và duy trì",
+    "limit": "Không toàn năng ngoài phạm vi",
+    "lock_level": "APPROVED"
+  },
+  {
+    "id": "RULE-011",
+    "status": "APPROVED",
+    "source": "N2.1–N2.9; N4",
+    "name": "Thần thông",
+    "condition": "Mỗi đạo thống phân loại riêng",
+    "limit": "Không ép cấp thuần thục chung",
+    "lock_level": "APPROVED"
+  },
+  {
+    "id": "RULE-012",
+    "status": "BASELINE",
+    "source": "N2.1–N2.9; N4",
+    "name": "Sinh vật",
+    "condition": "Nhiều hệ sinh mệnh; sinh thái có giới hạn",
+    "limit": "Không quy đổi cứng sang nhân tộc",
+    "lock_level": "BASELINE"
+  },
+  {
+    "id": "RULE-013",
+    "status": "BASELINE",
+    "source": "N2.1–N2.9; N4",
+    "name": "Trang bị",
+    "condition": "Nguồn, người giữ, giới hạn",
+    "limit": "Không tự xuất hiện sau mất",
+    "lock_level": "BASELINE"
+  },
+  {
+    "id": "RULE-014",
+    "status": "BASELINE",
+    "source": "N2.1–N2.9; N4",
+    "name": "Dược phẩm",
+    "condition": "Tương thích và độc tính",
+    "limit": "Không chữa mọi bệnh",
+    "lock_level": "BASELINE"
+  },
+  {
+    "id": "RULE-015",
+    "status": "BASELINE",
+    "source": "N2.1–N2.9; N4",
+    "name": "Khế ước",
+    "condition": "Điều kiện, luật hiệu lực, có thể bị phá",
+    "limit": "Không kiểm soát tuyệt đối mặc định",
+    "lock_level": "BASELINE"
+  },
+  {
+    "id": "RULE-016",
+    "status": "APPROVED",
+    "source": "N2.1–N2.9; N4",
+    "name": "Tri thức",
+    "condition": "Chỉ biết qua nguồn và thời gian",
+    "limit": "Lời báo không đồng nghĩa khách quan",
+    "lock_level": "APPROVED"
+  },
+  {
+    "id": "RULE-017",
+    "status": "APPROVED",
+    "source": "N2.1–N2.9; N4",
+    "name": "Tình cảm",
+    "condition": "Cá thể độc lập có lựa chọn",
+    "limit": "Không định trước quan hệ, tôn trọng tính độc lập",
+    "lock_level": "APPROVED"
+  },
+  {
+    "id": "RULE-018",
+    "status": "APPROVED",
+    "source": "N2.1–N2.9; N4",
+    "name": "Sát phạt",
+    "condition": "Giới hạn đạo đức đã chốt",
+    "limit": "Không tàn sát vô tội chỉ tăng tu vi",
+    "lock_level": "APPROVED"
+  },
+  {
+    "id": "RULE-019",
+    "status": "APPROVED",
+    "source": "N2.1–N2.9; N4",
+    "name": "Chính sử",
+    "condition": "Đã duyệt không sửa hồi tố",
+    "limit": "Bản thảo không tự thành canon",
+    "lock_level": "APPROVED"
+  },
+  {
+    "id": "RULE-021",
+    "status": "BASELINE",
+    "source": "N2.1–N2.9; N4",
+    "name": "Giá và vật tư",
+    "condition": "Ghi theo địa điểm, ngày, đơn vị, báo giá/giao dịch",
+    "limit": "Không quy đổi tiền khi chưa chốt",
+    "lock_level": "BASELINE"
+  },
+  {
+    "id": "RULE-022",
+    "status": "BASELINE",
+    "source": "N2.1–N2.9; N4",
+    "name": "Địa lý",
+    "condition": "Ghi lộ trình, thời gian, lời kể/đo thực",
+    "limit": "Không tự thêm khoảng cách tuyệt đối",
+    "lock_level": "BASELINE"
+  },
+  {
+    "id": "RULE-023",
+    "status": "BASELINE",
+    "source": "N2.1–N2.9; N4",
+    "name": "Thọ nguyên",
+    "condition": "Theo bảng tham chiếu, có hao tổn",
+    "limit": "Không gia hạn tự động bằng cấp bậc",
+    "lock_level": "BASELINE"
+  },
+  {
+    "id": "RULE-025",
+    "status": "APPROVED",
+    "source": "N4.11",
+    "name": "Cơ duyên không độc quyền",
+    "condition": "Mọi chủng tộc và thế lực có thể sở hữu hoặc tự chế tạo lợi thế",
+    "limit": "Không mặc định cơ duyên của nam chính mạnh nhất",
+    "lock_level": "APPROVED"
+  },
+  {
+    "id": "RULE-026",
+    "status": "APPROVED",
+    "source": "N4.11",
+    "name": "Hiệu quả tùy điều kiện",
+    "condition": "Đánh giá tương thích, tri thức, môi trường, chi phí và đối thủ",
+    "limit": "Không xóa chênh cảnh giới tùy tiện",
+    "lock_level": "APPROVED"
+  },
+  {
+    "id": "RULE-027",
+    "status": "APPROVED",
+    "source": "N4.11",
+    "name": "Trí tuệ Thần Vũ",
+    "condition": "Tính xa, xảo quyệt, thận trọng, chuẩn bị và chọn thời cơ",
+    "limit": "Không toàn trí, có thể thua và bỏ cơ duyên",
+    "lock_level": "APPROVED"
+  },
+  {
+    "id": "RULE-028",
+    "status": "APPROVED",
+    "source": "N4.11",
+    "name": "Đối thủ độc lập",
+    "condition": "Đồng minh và kẻ thù tự tìm, nghiên cứu và cải tiến cơ duyên",
+    "limit": "Không hạ trí tuệ để nâng nam chính",
+    "lock_level": "APPROVED"
+  },
+  {
+    "id": "RULE-029",
+    "status": "APPROVED",
+    "source": "N4.11",
+    "name": "Nguồn cơ duyên",
+    "condition": "Ghi ID, lịch sử sở hữu, điều kiện, chi phí, giới hạn và khắc chế",
+    "limit": "Không cấp sức mạnh từ dữ liệu chưa gieo",
+    "lock_level": "APPROVED"
+  },
+  {
+    "id": "RULE-030",
+    "status": "APPROVED",
+    "source": "N4.11",
+    "name": "Không mặc định thu phục",
+    "condition": "Cơ duyên có thể bị bỏ qua, tranh đoạt, phá hủy hoặc thành gánh nặng",
+    "limit": "Không chuyển mọi vật mạnh về nam chính",
+    "lock_level": "APPROVED"
+  }
+]

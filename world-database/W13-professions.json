@@ -1,0 +1,235 @@
+[
+  {
+    "id": "JOB-001",
+    "status": "PROPOSED",
+    "source": "N4.1–N4.10",
+    "name": "Dược đồng",
+    "role": "Nhận dạng, sơ chế, ghi đơn",
+    "limit": "Không tự chẩn trị vượt quyền",
+    "related_ref": "HERB-001"
+  },
+  {
+    "id": "JOB-002",
+    "status": "PROPOSED",
+    "source": "N4.1–N4.10",
+    "name": "Dược sư",
+    "role": "Dược tính, bảo quản",
+    "limit": "Cần mẫu và tri thức",
+    "related_ref": "HERB-001"
+  },
+  {
+    "id": "JOB-003",
+    "status": "PROPOSED",
+    "source": "N4.1–N4.10",
+    "name": "Y sư",
+    "role": "Chẩn trị sinh mệnh",
+    "limit": "Không bảo đảm chữa khỏi",
+    "related_ref": "PILL-001"
+  },
+  {
+    "id": "JOB-004",
+    "status": "PROPOSED",
+    "source": "N4.1–N4.10",
+    "name": "Đan sư",
+    "role": "Luyện đan",
+    "limit": "Lò, công pháp, nguyên liệu",
+    "related_ref": "PILL-004"
+  },
+  {
+    "id": "JOB-005",
+    "status": "PROPOSED",
+    "source": "N4.1–N4.10",
+    "name": "Độc sư",
+    "role": "Nghiên cứu tác động bất lợi",
+    "limit": "Tùy tương thích",
+    "related_ref": "HERB-002"
+  },
+  {
+    "id": "JOB-006",
+    "status": "PROPOSED",
+    "source": "N4.1–N4.10",
+    "name": "Linh thực sư",
+    "role": "Trồng linh dược",
+    "limit": "Mùa, đất, linh khí",
+    "related_ref": "HERB-006"
+  },
+  {
+    "id": "JOB-007",
+    "status": "PROPOSED",
+    "source": "N4.1–N4.10",
+    "name": "Luyện khí sư",
+    "role": "Chế tạo và sửa",
+    "limit": "Vật liệu, tải",
+    "related_ref": "MAT-005"
+  },
+  {
+    "id": "JOB-008",
+    "status": "PROPOSED",
+    "source": "N4.1–N4.10",
+    "name": "Trận pháp sư",
+    "role": "Tổ chức quy luật",
+    "limit": "Trận cơ và trận nhãn",
+    "related_ref": "DAO-084"
+  },
+  {
+    "id": "JOB-009",
+    "status": "PROPOSED",
+    "source": "N4.1–N4.10",
+    "name": "Phù sư",
+    "role": "Khắc thuật vào vật dẫn",
+    "limit": "Vật dẫn hữu hạn",
+    "related_ref": "DAO-085"
+  },
+  {
+    "id": "JOB-010",
+    "status": "PROPOSED",
+    "source": "N4.1–N4.10",
+    "name": "Ngự thú sư",
+    "role": "Thuần dưỡng, hợp tác",
+    "limit": "Tập tính, khế ước",
+    "related_ref": "BEAST-001"
+  },
+  {
+    "id": "JOB-011",
+    "status": "PROPOSED",
+    "source": "N4.1–N4.10",
+    "name": "Thú y",
+    "role": "Chăm sóc sinh vật",
+    "limit": "Khác biệt chủng loại",
+    "related_ref": "BEAST-002"
+  },
+  {
+    "id": "JOB-012",
+    "status": "PROPOSED",
+    "source": "N4.1–N4.10",
+    "name": "Ngự trùng sư",
+    "role": "Nuôi quần thể",
+    "limit": "Chu kỳ sinh sản",
+    "related_ref": "BEAST-006"
+  },
+  {
+    "id": "JOB-013",
+    "status": "PROPOSED",
+    "source": "N4.1–N4.10",
+    "name": "Giám bảo sư",
+    "role": "Định giá, xác thực",
+    "limit": "Chứng cứ và sai số",
+    "related_ref": "ITEM-004"
+  },
+  {
+    "id": "JOB-014",
+    "status": "PROPOSED",
+    "source": "N4.1–N4.10",
+    "name": "Thám khoáng sư",
+    "role": "Tìm mạch, lấy mẫu",
+    "limit": "Địa chất, quyền sở hữu",
+    "related_ref": "MAT-005"
+  },
+  {
+    "id": "JOB-015",
+    "status": "PROPOSED",
+    "source": "N4.1–N4.10",
+    "name": "Khôi lỗi sư",
+    "role": "Tạo vật điều khiển",
+    "limit": "Nguồn lực, cấu trúc",
+    "related_ref": "DAO-086"
+  },
+  {
+    "id": "JOB-016",
+    "status": "PROPOSED",
+    "source": "N4.1–N4.10",
+    "name": "Khảo cổ sư",
+    "role": "Đọc dấu vết cổ",
+    "limit": "Không tự xác thực lịch sử",
+    "related_ref": "ITEM-009"
+  },
+  {
+    "id": "JOB-017",
+    "status": "PROPOSED",
+    "source": "N4.1–N4.10",
+    "name": "Dị học gia",
+    "role": "Nghiên cứu dị tượng",
+    "limit": "Giới hạn quan sát"
+  },
+  {
+    "id": "JOB-018",
+    "status": "PROPOSED",
+    "source": "N4.1–N4.10",
+    "name": "Thương nhân",
+    "role": "Giao dịch, vận chuyển",
+    "limit": "Giá, thuế, tín nhiệm",
+    "related_ref": "LOC-012"
+  },
+  {
+    "id": "JOB-019",
+    "status": "PROPOSED",
+    "source": "N4.1–N4.10",
+    "name": "Bốc toán sư",
+    "role": "Suy luận thiên cơ",
+    "limit": "Thông tin bất toàn",
+    "related_ref": "DAO-060"
+  },
+  {
+    "id": "JOB-020",
+    "status": "PROPOSED",
+    "source": "N4.1–N4.10",
+    "name": "Mệnh lý sư",
+    "role": "Nghiên cứu căn nguyên mệnh",
+    "limit": "Phạm vi luật",
+    "related_ref": "DAO-055"
+  },
+  {
+    "id": "JOB-021",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Dược liệu giám định sư",
+    "role": "Xác thực giống và tình trạng bảo quản",
+    "limit": "Không kết luận chỉ từ tên gọi",
+    "related_ref": "HERB-001"
+  },
+  {
+    "id": "JOB-022",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Linh thú nhân giống sư",
+    "role": "Theo dõi huyết mạch và sức khỏe con non",
+    "limit": "Không mặc định truyền thiên phú",
+    "related_ref": "BEAST-001"
+  },
+  {
+    "id": "JOB-023",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Pháp khí tu bổ sư",
+    "role": "Sửa cấu trúc và kiểm thử tải",
+    "limit": "Không sửa căn nguyên chưa hiểu",
+    "related_ref": "ITEM-011"
+  },
+  {
+    "id": "JOB-024",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Giới hành dẫn đường",
+    "role": "Duy trì tuyến và điểm neo",
+    "limit": "Tuyến có thể đóng",
+    "related_ref": "DAO-052"
+  },
+  {
+    "id": "JOB-025",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Hộ khế sư",
+    "role": "Soạn, kiểm tra phạm vi khế ước",
+    "limit": "Không bảo đảm thi hành mọi miền",
+    "related_ref": "DAO-062"
+  },
+  {
+    "id": "JOB-026",
+    "status": "PROPOSED",
+    "source": "N4.11",
+    "name": "Địa mạch khảo sư",
+    "role": "Đo nguồn khí và chu kỳ địa mạch",
+    "limit": "Chỉ kết luận trong vùng khảo sát",
+    "related_ref": "DAO-042"
+  }
+]

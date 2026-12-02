@@ -39,8 +39,8 @@ jobs:
             '04-dao': "step('route:to');step('batch:train');step('break');show('dao');if(!document.querySelector('[data-filter=\"Vật chất\"]'))throw Error('DAO navigation');document.querySelector('[data-filter=\"Vật chất\"]').click();",
             '05-story': "step('route:to');step('go:LOC013');step('story:letter');show('story');if(!document.querySelector('[data-act=\"storyPick:letter:trust\"]'))throw Error('Story missing');",
           }
-          scenarios['06-cultivation'] = "step('route:to');step('prepare');step('break');show('cult');if(!document.querySelector('[data-act=\\"prepare\\"]'))throw Error('Preparation missing');"
-          scenarios['07-investigation'] = "step('route:to');step('story:ledger');step('storyPick:ledger:copy');step('prepare');step('break');step('go:LOC013');step('story:letter');step('storyPick:letter:trust');step('go:LOC012');step('story:archive');show('story');if(!document.querySelector('[data-act=\\"storyPick:archive:compare\\"]'))throw Error('Archive branch missing');"
+          scenarios['06-cultivation'] = "step('route:to');step('prepare');step('break');show('cult');if(!document.querySelector('[data-act=\"prepare\"]'))throw Error('Preparation missing');"
+          scenarios['07-investigation'] = "step('route:to');step('story:ledger');step('storyPick:ledger:copy');step('prepare');step('break');step('go:LOC013');step('story:letter');step('storyPick:letter:trust');step('go:LOC012');step('story:archive');show('story');if(!document.querySelector('[data-act=\"storyPick:archive:compare\"]'))throw Error('Archive branch missing');"
           for name, body in scenarios.items():
               test = "<script>try{"+common+body+";document.body.dataset.runtime='PASS';}catch(e){document.body.dataset.runtime='FAIL';document.body.dataset.error=e.message;}</script>"
               Path('runtime/'+name+'.html').write_text(source.replace('</body>',test+'</body>'))

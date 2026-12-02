@@ -1,0 +1,70 @@
+name: G8 runtime screenshots
+on:
+  push:
+    paths:
+      - 'interactive-game/index.html'
+      - '.github/workflows/g8-runtime.yml'
+  pull_request:
+    paths:
+      - 'interactive-game/index.html'
+      - '.github/workflows/g8-runtime.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  chromium:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+      - name: Create browser scenarios from canonical HTML
+        shell: bash
+        run: |
+          mkdir -p runtime
+          cp interactive-game/index.html runtime/index.html
+          python3 - <<'PY'
+          from pathlib import Path
+          source = Path('interactive-game/index.html').read_text()
+          common = """
+          function step(id) {
+            if (!G.options(s).some(x => x.id===id && x.enabled)) throw Error('Blocked: '+id);
+            s=G.act(s,id); if(!G.validate(s)) throw Error('Invalid: '+id);
+          }
+          function show(view) { tab=view;page=0;filter='Tất cả';render(); }
+          """
+          scenarios={
+            '01-opening': "if(!document.querySelector('[data-act=\"route:to\"]')) throw Error('Opening missing');",
+            '02-town': "document.querySelector('[data-act=\"route:to\"]').click(); step('batch:train'); step('break'); if(s.realm!==1)throw Error('Breakthrough');show('all');",
+            '03-combat': "step('route:to');step('go:LOC012');step('go:LOC022');step('go:LOC021');step('hunt:rat');step('hit');show('farm');if(!s.combat)throw Error('Combat missing');",
+            '04-dao': "step('route:to');step('batch:train');step('break');show('dao');if(!document.querySelector('[data-filter=\"Vật chất\"]'))throw Error('DAO navigation');document.querySelector('[data-filter=\"Vật chất\"]').click();",
+            '05-story': "step('route:to');step('go:LOC013');step('story:letter');show('story');if(!document.querySelector('[data-act=\"storyPick:letter:trust\"]'))throw Error('Story missing');",
+          }
+          for name, body in scenarios.items():
+              test = "<script>try{"+common+body+";document.body.dataset.runtime='PASS';}catch(e){document.body.dataset.runtime='FAIL';document.body.dataset.error=e.message;}</script>"
+              Path('runtime/'+name+'.html').write_text(source.replace('</body>',test+'</body>'))
+          PY
+      - name: Run actual offline Chrome and capture
+        shell: bash
+        run: |
+          set -euo pipefail
+          CHROME=$(command -v google-chrome || command -v chromium || command -v chromium-browser)
+          for f in runtime/0*.html; do
+            name=$(basename "$f" .html)
+            url="file://$PWD/$f"
+            "$CHROME" --headless --no-sandbox --disable-gpu --disable-dev-shm-usage --user-data-dir="/tmp/vdqn-$name" --window-size=1440,900 --virtual-time-budget=1000 --dump-dom "$url" > "runtime/$name.dom" 2>/dev/null
+            grep -q 'data-runtime="PASS"' "runtime/$name.dom" || { grep -o 'data-error="[^"]*"' "runtime/$name.dom" || true; exit 1; }
+            "$CHROME" --headless --no-sandbox --disable-gpu --disable-dev-shm-usage --user-data-dir="/tmp/vdqn-shot-$name" --window-size=1440,900 --virtual-time-budget=1000 --screenshot="$PWD/runtime/$name.png" "$url" 2>/dev/null
+          done
+          echo "Runtime 5/5 PASS" > runtime/RESULT.txt
+          git rev-parse HEAD >> runtime/RESULT.txt
+          sha256sum interactive-game/index.html >> runtime/RESULT.txt
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: VDQ-N-G8-runtime
+          path: |
+            runtime/index.html
+            runtime/*.png
+            runtime/*.dom
+            runtime/RESULT.txt
+          if-no-files-found: error

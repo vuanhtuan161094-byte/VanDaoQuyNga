@@ -74,7 +74,7 @@ jobs:
           const artAlias=__ALIAS__;
           function raster(k,cls,alt){let url=artR6[artAlias[k]||k];return url?'<img class="'+cls+'" src="'+url+'" alt="'+esc(alt||'')+'" draggable="false">':'';}
           function portrait(k){return raster('p_'+k,'portraitRaster',k==='hero'?'Tần Thần Vũ':G.npcNames[k])||vectorPortrait(k);}
-          function sceneArt(kind,loc,hour){let region=G.locationRegion[loc],key='s_'+(region||loc);if(s.event==='opening')key='e_opening';else if(s.event==='cave'||s.event==='treasure'||s.dungeon)key='e_cave';else if(s.event==='tribulation')key='e_ruin';else if(s.combat&&!region)key='e_beast';let art=raster(key,'sceneRaster','Minh họa '+G.locations[loc][0]);return art||vectorSceneArt(kind,loc,hour);}
+          function sceneArt(kind,loc,hour){let region=G.locationRegion[loc],key='s_'+(region||loc);if(s.event==='opening')key='e_opening';else if(s.event==='cave'||s.event==='treasure'||s.dungeon&&!region)key='e_cave';else if(s.event==='tribulation')key='e_ruin';else if(s.event==='story:letter')key='e_herb';else if(s.event==='story:ledger'||s.event==='story:verdict')key='e_elder';else if(s.combat&&!region)key='e_beast';let art=raster(key,'sceneRaster','Minh họa '+G.locations[loc][0]);return art||vectorSceneArt(kind,loc,hour);}
           function itemArt(k){let g=G.gearData[k],n=G.items[k]?.[0]||'',key=g?.slot==='weapon'?'weapon':g?.slot==='body'?'armor'+Math.min(4,Math.floor(g.req/5)):g?null:/đan/i.test(n)?'pill':/kinh|quyết|pháp|thuật|yếu lược/i.test(n)?'book':'material';return (key&&raster('i_'+key,'itemRaster',n))||vectorItemArt(k);}
           function combatArt(){let key=G.locationRegion[s.loc]||'east';return raster('b_'+key,'combatRaster','Minh họa đối thủ')||raster('e_beast','combatRaster','Yêu thú');}
           '''
@@ -103,7 +103,7 @@ jobs:
           Path("runtime").mkdir(exist_ok=True)
           Path("runtime/ART-SOURCES.json").write_text(json.dumps({k:{"source":v["source"],"bytes":v["bytes"]} for k,v in assets.items()},indent=2))
           print("Illustration mappings:",len(assets),"unique embedded:",len(image_map),"HTML bytes:",len(source.encode()))
-                    PY
+          PY
       - name: Create browser scenarios from canonical HTML
         shell: bash
         run: |

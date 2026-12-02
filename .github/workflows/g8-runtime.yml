@@ -1,4 +1,4 @@
-name: G9-R2 runtime screenshots
+name: G9-R3 runtime screenshots
 on:
   push:
     paths:
@@ -44,6 +44,8 @@ jobs:
           scenarios["08-endgame-progress"] = "step('route:to');show('story');if(!document.body.innerText.includes('3 bí cảnh hậu kỳ'))throw Error('Ending milestones missing');"
           scenarios["09-tribulation"] = "step('route:to');s.realm=3;s.minor=2;s.qi=999;s.knowledge=30;s.inv.spirit=2;let v=G.breakthroughRegion(s);s.inv[v.herb]=1;s.inv[v.ore]=1;s.adventure.kills[v.mob]=1;step('break');show('cult');if(s.event!=='tribulation')throw Error('Trial missing');"
           scenarios["10-late-boss"] = "step('route:to');s.realm=25;s.loc='G5-chaos-wild';s.hp=800;s.maxHp=800;s.mp=100;s.maxMp=100;step('zone:g7_unknown');step('dfight');show('farm');if(!document.body.innerText.includes('Hộ thể'))throw Error('Boss pattern missing');"
+          scenarios["11-choice-journal"] = "step('route:to');step('story:ledger');step('storyPick:ledger:copy');show('story');if(!document.body.innerText.includes('Ngươi giấu bản sao'))throw Error('Choice journal missing');"
+          scenarios["12-sold-evidence"] = "step('route:to');step('story:ledger');step('storyPick:ledger:copy');step('prepare');step('break');step('go:LOC013');step('story:letter');step('storyPick:letter:trust');step('go:LOC012');step('story:archive');step('storyPick:archive:sell');step('go:LOC011');step('story:verdict');show('story');if(G.options(s).find(x=>x.id==='storyPick:verdict:research').enabled)throw Error('Sold evidence gate');"
           for name, body in scenarios.items():
               test = "<script>try{"+common+body+";document.body.dataset.runtime='PASS';}catch(e){document.body.dataset.runtime='FAIL';document.body.dataset.error=e.message;}</script>"
               Path('runtime/'+name+'.html').write_text(source.replace('</body>',test+'</body>'))
@@ -60,13 +62,13 @@ jobs:
             grep -q 'data-runtime="PASS"' "runtime/$name.dom" || { grep -o 'data-error="[^"]*"' "runtime/$name.dom" || true; exit 1; }
             "$CHROME" --headless --no-sandbox --disable-gpu --disable-dev-shm-usage --user-data-dir="/tmp/vdqn-shot-$name" --window-size=1440,900 --virtual-time-budget=1000 --screenshot="$PWD/runtime/$name.png" "$url" 2>/dev/null
           done
-          echo "Runtime 10/10 PASS" > runtime/RESULT.txt
+          echo "Runtime 12/12 PASS" > runtime/RESULT.txt
           git rev-parse HEAD >> runtime/RESULT.txt
           sha256sum interactive-game/index.html >> runtime/RESULT.txt
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: VDQ-N-G9-R2-runtime
+          name: VDQ-N-G9-R3-runtime
           path: |
             runtime/index.html
             runtime/*.png

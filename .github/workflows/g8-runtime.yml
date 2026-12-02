@@ -1,4 +1,4 @@
-name: G9-R5 runtime screenshots
+name: G9-R6 runtime screenshots
 on:
   push:
     paths:
@@ -10,13 +10,100 @@ on:
       - '.github/workflows/g8-runtime.yml'
   workflow_dispatch:
 permissions:
-  contents: read
+  contents: write
 jobs:
   chromium:
     runs-on: ubuntu-latest
-    timeout-minutes: 6
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+      - name: Import and embed existing illustrations
+        shell: bash
+        run: |
+          python3 -c 'import PIL' || python3 -m pip install Pillow
+          python3 - <<'PY'
+          from pathlib import Path
+          from PIL import Image,ImageOps
+          from concurrent.futures import ThreadPoolExecutor
+          import urllib.request,io,base64,json,hashlib
+          A="https://raw.githubusercontent.com/Liyucheng1997/200_game-guihu-bahuang/407957292e2faabdbbd3bf716c6daa67e27cadd1/assets/"
+          B="https://raw.githubusercontent.com/alikatong/songjian-kouxian/6a1ef69d4ac23e6512397a3e865e5578c2119f93/backend/public/assets/"
+          sources={}
+          for key,name in {"hero":"poor_household_male","mac":"village_teacher_male","to":"herbalist_family_female","bui":"artisan_family_male","chu":"tenant_family_male","phung":"woodcutter_family_male","luc":"hunter_family_male"}.items():sources["p_"+key]=(B+"portraits/"+name+".webp",(220,240),(.5,.22),82)
+          for key,name in {"LOC011":"sect_outer_court","LOC013":"alchemy_peak","LOC012":"luoxia","LOC022":"mirror_lake","LOC021":"qingyun_foothill","LOC017":"blackstone_forest","LOC019":"ancient_soul_ruins","LOC024":"clear_spring_cliff","east":"mist_forest","south":"blackstone_forest","sea":"mirror_lake","west":"red_maple_valley","north":"clear_spring_cliff","central":"sect_outer_court","abyss":"law_abyss","hidden":"ancient_soul_ruins","heavens":"heaven_gate","chaos":"spirit_vein_valley"}.items():sources["s_"+key]=(B+"areas/"+name+".webp",(840,215),(.5,.48),78)
+          for key,name in {"east":"mist_forest","south":"blackstone_forest","sea":"mirror_lake","west":"red_maple_valley","north":"clear_spring_cliff","central":"sect_outer_court","abyss":"law_abyss","hidden":"ancient_soul_ruins","heavens":"heaven_gate","chaos":"spirit_vein_valley"}.items():sources["b_"+key]=(B+"bosses/boss_"+name+".webp",(200,200),(.5,.3),78)
+          for key,name in {"cave":"event_cave","herb":"event_herb","ruin":"event_ruin","opening":"bg_main","beast":"event_beast","elder":"event_elder"}.items():sources["e_"+key]=(A+name+".png",(840,215),(.5,.48),77)
+          for key,name in {"weapon":"icon_sword","pill":"icon_pill","material":"icon_stone","book":"icon_book"}.items():sources["i_"+key]=(A+name+".png",(112,112),(.5,.5),78)
+          for key,stage in [("armor0","mortal"),("armor1","lianqi"),("armor2","jindan"),("armor3","huashen"),("armor4","dacheng")]:sources["i_"+key]=(B+"equipment/armor_"+stage+".webp",(112,112),(.5,.45),78)
+          def download(pair):
+              key,(url,size,center,quality)=pair
+              data=None
+              for attempt in range(3):
+                  try:
+                      req=urllib.request.Request(url,headers={"User-Agent":"VDQN-art-preview/1.0"})
+                      data=urllib.request.urlopen(req,timeout=35).read()
+                      break
+                  except Exception:
+                      if attempt==2:raise
+              im=Image.open(io.BytesIO(data)).convert("RGBA")
+              bg=Image.new("RGBA",im.size,"#283b35");bg.alpha_composite(im)
+              im=ImageOps.fit(bg.convert("RGB"),size,method=Image.Resampling.LANCZOS,centering=center)
+              out=io.BytesIO();im.save(out,"WEBP",quality=quality,method=5)
+              return key,{"data":"data:image/webp;base64,"+base64.b64encode(out.getvalue()).decode(),"source":url,"bytes":len(out.getvalue())}
+          with ThreadPoolExecutor(max_workers=8) as pool:assets=dict(pool.map(download,sources.items()))
+          # Store each identical image once, use aliases for repeated geography.
+          dedup={};alias={}
+          for k,v in assets.items():
+              sha=hashlib.sha256(v["data"].encode()).hexdigest()
+              if sha in dedup:alias[k]=dedup[sha]
+              else:dedup[sha]=k
+          image_map={k:v["data"] for k,v in assets.items() if k not in alias}
+          source=Path("interactive-game/index.html").read_text()
+          def replace(a,b):
+              global source
+              assert a in source,a[:120]
+              source=source.replace(a,b,1)
+          replace("VẠN ĐẠO KÝ · G9-R5","VẠN ĐẠO KÝ · G9-R6")
+          replace("function portrait(k){","function vectorPortrait(k){")
+          replace("function sceneArt(kind,loc,hour){","function vectorSceneArt(kind,loc,hour){")
+          replace("function itemArt(k){","function vectorItemArt(k){")
+          ui=r'''
+          const artR6=__ART__;
+          const artAlias=__ALIAS__;
+          function raster(k,cls,alt){let url=artR6[artAlias[k]||k];return url?'<img class="'+cls+'" src="'+url+'" alt="'+esc(alt||'')+'" draggable="false">':'';}
+          function portrait(k){return raster('p_'+k,'portraitRaster',k==='hero'?'Tần Thần Vũ':G.npcNames[k])||vectorPortrait(k);}
+          function sceneArt(kind,loc,hour){let region=G.locationRegion[loc],key='s_'+(region||loc);if(s.event==='opening')key='e_opening';else if(s.event==='cave'||s.event==='treasure'||s.dungeon)key='e_cave';else if(s.event==='tribulation')key='e_ruin';else if(s.combat&&!region)key='e_beast';let art=raster(key,'sceneRaster','Minh họa '+G.locations[loc][0]);return art||vectorSceneArt(kind,loc,hour);}
+          function itemArt(k){let g=G.gearData[k],n=G.items[k]?.[0]||'',key=g?.slot==='weapon'?'weapon':g?.slot==='body'?'armor'+Math.min(4,Math.floor(g.req/5)):g?null:/đan/i.test(n)?'pill':/kinh|quyết|pháp|thuật|yếu lược/i.test(n)?'book':'material';return (key&&raster('i_'+key,'itemRaster',n))||vectorItemArt(k);}
+          function combatArt(){let key=G.locationRegion[s.loc]||'east';return raster('b_'+key,'combatRaster','Minh họa đối thủ')||raster('e_beast','combatRaster','Yêu thú');}
+          '''
+          ui=ui.replace("__ART__",json.dumps(image_map,separators=(",",":"))).replace("__ALIAS__",json.dumps(alias,separators=(",",":")))
+          replace("function illustratedRecord(",ui+"function illustratedRecord(")
+          replace('<span class="fighterIcon">✦</span>', '<span class="fighterIcon">\'+portrait("hero")+\'</span>')
+          replace('<span class="fighterIcon enemyIcon">◆</span>', '<span class="fighterIcon enemyIcon">\'+combatArt()+\'</span>')
+          css=r'''
+          /* R6 raster illustration, same offline engine. */
+          .scene-art{height:152px;position:relative;background:#243b35}
+          .scene-art:after{content:"";position:absolute;inset:0;pointer-events:none;box-shadow:inset 0 -15px 25px #18292055}
+          .scene-art .sceneRaster{width:100%;height:100%;display:block;object-fit:cover;object-position:center}
+          .scene.story .scene-art{height:145px}.scene.world .scene-art{height:125px}
+          .scene.combat .scene-art,.scene.dungeon .scene-art{height:86px}
+          .speakerPortrait{width:115px}.portraitRaster{display:block;width:100%;height:auto;border-radius:5px;border:1px solid #b5a076;object-fit:cover}
+          .feedbackPortrait .portraitRaster,.recordArt .portraitRaster{width:100%;height:auto}
+          .recordArt .itemRaster{display:block;width:100%;height:auto;border:1px solid #ad996b;border-radius:5px}
+          .fighterIcon{width:43px;height:43px;overflow:hidden;border-radius:5px;flex:none;background:#345247}
+          .fighterIcon img{width:100%;height:100%;object-fit:cover;border:none;border-radius:0}
+          @media(min-width:1200px) and (max-height:850px){.scene.story .scene-art{height:104px}.scene.world .scene-art{height:95px}.scene.combat .scene-art,.scene.dungeon .scene-art{height:48px}.speakerPortrait{width:90px}.fighterIcon{width:31px;height:31px}}
+          @media(max-width:650px){.scene.story .scene-art,.scene.world .scene-art{height:95px}.speakerPortrait{width:73px}.fighterIcon{width:28px;height:28px}}
+          '''
+          replace("</style>",css+"</style>")
+          replace("</body>",'<!-- R6 temporary art: source manifests retained in runtime ART-SOURCES.json; '+A+' ; '+B+' . Copyright permissions not verified. -->\n</body>')
+          Path("interactive-game/index.html").write_text(source)
+          Path("runtime").mkdir(exist_ok=True)
+          Path("runtime/ART-SOURCES.json").write_text(json.dumps({k:{"source":v["source"],"bytes":v["bytes"]} for k,v in assets.items()},indent=2))
+          print("Illustration mappings:",len(assets),"unique embedded:",len(image_map),"HTML bytes:",len(source.encode()))
+                    PY
       - name: Create browser scenarios from canonical HTML
         shell: bash
         run: |
@@ -48,9 +135,9 @@ jobs:
           scenarios["12-sold-evidence"] = "step('route:to');step('story:ledger');step('storyPick:ledger:copy');step('prepare');step('break');step('go:LOC013');step('story:letter');step('storyPick:letter:trust');step('go:LOC012');step('story:archive');step('storyPick:archive:sell');step('go:LOC011');step('story:verdict');show('story');if(G.options(s).find(x=>x.id==='storyPick:verdict:research').enabled)throw Error('Sold evidence gate');"
           scenarios["13-dialogue"] = "step('route:to');step('go:LOC013');show('people');document.querySelector('[data-filter=\"Giao tiếp\"]').click();document.querySelector('[data-act=\"visitNPC:to\"]').click();if(!document.querySelector('#feedback').textContent.includes('Tô Thanh Ly'))throw Error('Dialogue missing');"
           scenarios["14-consequence"] = "step('route:to');step('story:ledger');show('story');document.querySelector('[data-act=\"storyPick:ledger:copy\"]').click();if(!document.querySelector('#feedback').innerText.includes('Ngươi giấu bản sao'))throw Error('Consequence missing');"
-          scenarios["15-npc-codex"] = "step('route:to');show('people');if(document.querySelectorAll('.recordArt svg').length!==3)throw Error('NPC portraits missing');"
-          scenarios["16-inventory"] = "step('route:to');show('bag');if(!document.querySelector('.recordArt svg'))throw Error('Item illustrations missing');"
-          scenarios["17-river"] = "step('route:to');step('go:LOC012');step('go:LOC022');show('all');if(!document.querySelector('#sceneArt svg'))throw Error('Landscape missing');"
+          scenarios["15-npc-codex"] = "step('route:to');show('people');if(document.querySelectorAll('.recordArt img').length!==3)throw Error('NPC portraits missing');"
+          scenarios["16-inventory"] = "step('route:to');show('bag');if(!document.querySelector('.recordArt img'))throw Error('Item illustrations missing');"
+          scenarios["17-river"] = "step('route:to');step('go:LOC012');step('go:LOC022');show('all');if(!document.querySelector('#sceneArt img'))throw Error('Landscape missing');"
           for name, body in scenarios.items():
               test = "<script>try{"+common+body+";document.body.dataset.runtime='PASS';}catch(e){document.body.dataset.runtime='FAIL';document.body.dataset.error=e.message;}</script>"
               Path('runtime/'+name+'.html').write_text(source.replace('</body>',test+'</body>'))
@@ -71,15 +158,25 @@ jobs:
           echo "Runtime 17/17 PASS" > runtime/RESULT.txt
           git rev-parse HEAD >> runtime/RESULT.txt
           sha256sum interactive-game/index.html >> runtime/RESULT.txt
+      - name: Record generated game on QA branch
+        if: success() && github.event_name == 'pull_request' && github.event.pull_request.head.ref == 'qa/g8-runtime' && github.event.pull_request.head.repo.full_name == github.repository
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add interactive-game/index.html
+          git commit -m "R6 generated offline illustration payload"
+          git push origin HEAD:qa/g8-runtime
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: VDQ-N-G9-R5-runtime
+          name: VDQ-N-G9-R6-runtime
           path: |
             runtime/index.html
             runtime/*.png
             runtime/*.dom
             runtime/RESULT.txt
+            runtime/ART-SOURCES.json
           if-no-files-found: error
 
 # Runtime acceptance of the canonical G8 HTML, no gameplay fork.

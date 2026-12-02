@@ -68,3 +68,5 @@ jobs:
             runtime/*.dom
             runtime/RESULT.txt
           if-no-files-found: error
+
+# Runtime acceptance of the canonical G8 HTML, no gameplay fork.
